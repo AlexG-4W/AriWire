@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="129.56mm" height="88mm" viewBox="0 0 129.56 88" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title>Test harness with a picture</title>
+  <rect width="129.56" height="88" fill="#ffffff" />
+  <text x="10" y="15" font-size="5" fill="#000000" font-weight="bold">Test harness with a picture</text>
+  <polyline points="38,66.75 76.75,66.75 96.75,36.25 99.75,36.25" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="38,66.75 76.75,66.75 96.75,36.25 99.75,36.25" fill="none" stroke="#d32f2f" stroke-width="0.7" />
+  <text x="40" y="65.75" font-size="2.5" fill="#000000">L1 RD 0.5 mm² 400 mm</text>
+  <polyline points="38,71.25 76.75,71.25 96.75,40.75 99.75,40.75" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="38,71.25 76.75,71.25 96.75,40.75 99.75,40.75" fill="none" stroke="#2e7d32" stroke-width="0.7" />
+  <polyline points="38,71.25 76.75,71.25 96.75,40.75 99.75,40.75" fill="none" stroke="#fdd835" stroke-width="0.7" stroke-dasharray="2 2" />
+  <text x="40" y="70.25" font-size="2.5" fill="#000000">L2 GNYE 0.5 mm² 400 mm</text>
+  <rect x="10" y="25" width="28" height="9" fill="#e8edf2" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="28.12" font-size="2.5" fill="#000000" font-weight="bold">X1 Датчик</text>
+  <text x="12" y="32.62" font-size="2.5" fill="#000000">TEST-ROUND-4</text>
+  <rect x="10" y="34" width="28" height="26" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <circle cx="24" cy="47" r="11" fill="#eceff1" stroke="#000000" stroke-width="0.3" />
+  <circle cx="24" cy="47" r="8.5" fill="#ffffff" stroke="#000000" stroke-width="0.3" />
+  <polyline points="22.5,38.6 22.5,40.2 25.5,40.2 25.5,38.6" fill="none" stroke="#000000" stroke-width="0.3" />
+  <path d="M32,54.5A11,11 0 0 1 24,57.95A11,11 0 0 1 16,54.5" fill="none" stroke="#d32f2f" stroke-width="0.3" />
+  <circle cx="20.5" cy="44" r="1.2" fill="#fdd835" stroke="#000000" stroke-width="0.2" />
+  <circle cx="27.5" cy="44" r="1.2" fill="#fdd835" stroke="#000000" stroke-width="0.2" />
+  <circle cx="27.5" cy="50.5" r="1.2" fill="#fdd835" stroke="#000000" stroke-width="0.2" />
+  <circle cx="20.5" cy="50.5" r="1.2" fill="#fdd835" stroke="#000000" stroke-width="0.2" />
+  <text x="19.87" y="42.4" font-size="2.2" fill="#000000">1</text>
+  <text x="26.87" y="42.4" font-size="2.2" fill="#000000">2</text>
+  <text x="26.87" y="48.9" font-size="2.2" fill="#000000">3</text>
+  <text x="19.87" y="48.9" font-size="2.2" fill="#000000">4</text>
+  <rect x="10" y="60" width="5.44" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="63.12" font-size="2.5" fill="#000000">1</text>
+  <rect x="15.44" y="60" width="9.88" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.44" y="63.12" font-size="2.5" fill="#000000">PWR</text>
+  <rect x="25.31" y="60" width="12.69" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="27.31" y="63.12" font-size="2.5" fill="#000000">pwr</text>
+  <rect x="10" y="64.5" width="5.44" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="67.62" font-size="2.5" fill="#000000">2</text>
+  <rect x="15.44" y="64.5" width="9.88" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.44" y="67.62" font-size="2.5" fill="#000000">SIG</text>
+  <rect x="25.31" y="64.5" width="12.69" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="27.31" y="67.62" font-size="2.5" fill="#000000">out</text>
+  <rect x="10" y="69" width="5.44" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="72.12" font-size="2.5" fill="#000000">3</text>
+  <rect x="15.44" y="69" width="9.88" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.44" y="72.12" font-size="2.5" fill="#000000">GND</text>
+  <rect x="25.31" y="69" width="12.69" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="27.31" y="72.12" font-size="2.5" fill="#000000">gnd</text>
+  <rect x="10" y="73.5" width="5.44" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="76.62" font-size="2.5" fill="#000000">4</text>
+  <rect x="15.44" y="73.5" width="9.88" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="25.31" y="73.5" width="12.69" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="99.75" y="25" width="19.81" height="9" fill="#e8edf2" stroke="#000000" stroke-width="0.25" />
+  <text x="101.75" y="28.12" font-size="2.5" fill="#000000" font-weight="bold">X2 Вход</text>
+  <text x="101.75" y="32.62" font-size="2.5" fill="#000000">TEST-2</text>
+  <rect x="99.75" y="34" width="5.44" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="101.75" y="37.12" font-size="2.5" fill="#000000">1</text>
+  <rect x="105.19" y="34" width="8.06" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="107.19" y="37.12" font-size="2.5" fill="#000000">IN+</text>
+  <rect x="113.25" y="34" width="6.31" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="115.25" y="37.12" font-size="2.5" fill="#000000">in</text>
+  <rect x="99.75" y="38.5" width="5.44" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="101.75" y="41.62" font-size="2.5" fill="#000000">2</text>
+  <rect x="105.19" y="38.5" width="8.06" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="107.19" y="41.62" font-size="2.5" fill="#000000">IN-</text>
+  <rect x="113.25" y="38.5" width="6.31" height="4.5" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="115.25" y="41.62" font-size="2.5" fill="#000000">in</text>
+</svg>

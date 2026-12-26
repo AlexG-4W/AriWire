@@ -1,0 +1,45 @@
+# One shielded cable goes to two connectors, a bundle joins the third one.
+metadata:
+  title: Three connectors
+connectors:
+  BOX:
+    type: Test box
+    pinlabels: [A+, A-, B+, B-, SHELL]
+    notes: Tighten by hand
+  LEFT:
+    type: Test plug
+    pinlabels: ["+", "-"]
+  RIGHT:
+    type: Test plug
+    pinlabels: ["+", "-"]
+    image:
+      src: none.png
+cables:
+  K1:
+    pn: TEST-CABLE-4
+    wirecount: 4
+    color_code: DIN
+    shield: true
+    gauge: 24 AWG
+    length: 800 mm
+  B1:
+    category: bundle
+    colors: [RD, BK]
+    gauge: 0.5
+    length: 20 in
+    pn: [TEST-RED, TEST-BLACK]
+connections:
+  -
+    - BOX: [A+, A-, SHELL]
+    - K1: [1, 2, s]
+    - LEFT: ["+", "-", "-"]
+  -
+    - BOX: [B+, B-]
+    - K1: [GN, YE]
+    - RIGHT: [1, 2]
+  -
+    - LEFT: [1, 2]
+    - B1: [1, 2]
+    - RIGHT: [1, 2]
+additional_bom_items:
+  - {type: Test label, qty: 2}

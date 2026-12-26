@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.import_linter_cache/
+.coverage
+.hypothesis/
+/build/
+/dist/
+
+# Editors
+.idea/
+.vscode/
+
+# Real Visio files stay outside the repository; tools/check_stencils.py checks this too
+*.vs[sdt]
+*.vs[sdt][xm]
+!tests/fixtures/stencils/synthetic-*

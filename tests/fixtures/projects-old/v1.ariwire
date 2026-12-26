@@ -1,0 +1,954 @@
+{
+  "format": "ariwire",
+  "schema_version": 1,
+  "harness": {
+    "name": "Стенд проверки модулей (тестовые данные)",
+    "number": "TEST-100",
+    "revision": "B",
+    "description": "Все данные придуманы для теста",
+    "customer": "TEST",
+    "author": "Тест",
+    "checked_by": "",
+    "date": "2026-12-25",
+    "revisions": [
+      {
+        "revision": "A",
+        "date": "2026-12-01",
+        "description": "Первый выпуск",
+        "author": "Тест"
+      },
+      {
+        "revision": "B",
+        "date": "2026-12-25",
+        "description": "Добавлен модуль Б",
+        "author": "Тест"
+      }
+    ],
+    "notes": [
+      "Экран W1 соединён только со стороны стенда.",
+      "Экран W2 соединён с землёй через SP1.",
+      "Все данные придуманы для теста."
+    ],
+    "connector_types": [
+      {
+        "part_number": "TEST-15",
+        "manufacturer": "TEST",
+        "description": "Тестовый разъём, 15 контактов",
+        "pins": [
+          {
+            "number": "1",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "3",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "4",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "5",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "6",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "7",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "8",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "9",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "10",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "11",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "12",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "13",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "14",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "15",
+            "name": "",
+            "role": null,
+            "description": ""
+          }
+        ],
+        "image": null,
+        "picture": null,
+        "points": []
+      },
+      {
+        "part_number": "TEST-8",
+        "manufacturer": "TEST",
+        "description": "Тестовый разъём, 8 контактов",
+        "pins": [
+          {
+            "number": "1",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "3",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "4",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "5",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "6",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "7",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "8",
+            "name": "",
+            "role": null,
+            "description": ""
+          }
+        ],
+        "image": null,
+        "picture": null,
+        "points": []
+      },
+      {
+        "part_number": "TEST-PWR-4",
+        "manufacturer": "TEST",
+        "description": "Тестовый разъём питания",
+        "pins": [
+          {
+            "number": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "0V",
+            "role": "gnd",
+            "description": ""
+          },
+          {
+            "number": "3",
+            "name": "PG",
+            "role": "out",
+            "description": "Питание в норме"
+          },
+          {
+            "number": "4",
+            "name": "",
+            "role": null,
+            "description": ""
+          }
+        ],
+        "image": null,
+        "picture": null,
+        "points": []
+      }
+    ],
+    "cable_types": [
+      {
+        "part_number": "TEST-CABLE-4X0.25",
+        "manufacturer": "TEST",
+        "description": "Тестовый кабель 4 x 0,25 мм², экран",
+        "shielded": true,
+        "cores": [
+          {
+            "id": "1",
+            "color": "WH",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "2",
+            "color": "BN",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "3",
+            "color": "GN",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "4",
+            "color": "YE",
+            "area_mm2": 0.25
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "N1",
+        "label": "Стенд"
+      },
+      {
+        "id": "N2",
+        "label": "Развилка"
+      },
+      {
+        "id": "N3",
+        "label": "Модуль А"
+      },
+      {
+        "id": "N4",
+        "label": "Модуль Б"
+      },
+      {
+        "id": "N5",
+        "label": "Блок питания"
+      },
+      {
+        "id": "N6",
+        "label": "Питание"
+      }
+    ],
+    "segments": [
+      {
+        "id": "S1",
+        "start": "N1",
+        "end": "N2",
+        "length_mm": 800.0
+      },
+      {
+        "id": "S2",
+        "start": "N2",
+        "end": "N3",
+        "length_mm": 450.0
+      },
+      {
+        "id": "S3",
+        "start": "N2",
+        "end": "N6",
+        "length_mm": 650.0
+      },
+      {
+        "id": "S4",
+        "start": "N6",
+        "end": "N4",
+        "length_mm": 300.0
+      },
+      {
+        "id": "S5",
+        "start": "N6",
+        "end": "N5",
+        "length_mm": 1200.0
+      }
+    ],
+    "connectors": [
+      {
+        "id": "X1",
+        "type": "TEST-15",
+        "node": "N1",
+        "label": "Стенд",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "TXD_A",
+            "role": "out",
+            "description": "Данные к модулю А"
+          },
+          {
+            "pin": "2",
+            "name": "RXD_A",
+            "role": "in",
+            "description": "Данные от модуля А"
+          },
+          {
+            "pin": "3",
+            "name": "START_A",
+            "role": "out",
+            "description": "Пуск А"
+          },
+          {
+            "pin": "4",
+            "name": "READY_A",
+            "role": "in",
+            "description": "Готов А"
+          },
+          {
+            "pin": "5",
+            "name": "TXD_B",
+            "role": "out",
+            "description": "Данные к модулю Б"
+          },
+          {
+            "pin": "6",
+            "name": "RXD_B",
+            "role": "in",
+            "description": "Данные от модуля Б"
+          },
+          {
+            "pin": "7",
+            "name": "PG",
+            "role": "in",
+            "description": "Питание в норме"
+          },
+          {
+            "pin": "8",
+            "name": "GND",
+            "role": "gnd",
+            "description": "Общий"
+          },
+          {
+            "pin": "9",
+            "name": "SHIELD",
+            "role": null,
+            "description": "Экран W1"
+          },
+          {
+            "pin": "10",
+            "name": "START_B",
+            "role": "out",
+            "description": "Пуск Б"
+          },
+          {
+            "pin": "11",
+            "name": "READY_B",
+            "role": "in",
+            "description": "Готов Б"
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X2",
+        "type": "TEST-8",
+        "node": "N3",
+        "label": "Модуль А",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Питание"
+          },
+          {
+            "pin": "2",
+            "name": "GND",
+            "role": "gnd",
+            "description": "Общий"
+          },
+          {
+            "pin": "3",
+            "name": "RXD_A",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "4",
+            "name": "TXD_A",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "5",
+            "name": "START_A",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "6",
+            "name": "READY_A",
+            "role": "out",
+            "description": ""
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X3",
+        "type": "TEST-8",
+        "node": "N4",
+        "label": "Модуль Б",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Питание"
+          },
+          {
+            "pin": "2",
+            "name": "GND",
+            "role": "gnd",
+            "description": "Общий"
+          },
+          {
+            "pin": "3",
+            "name": "RXD_B",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "4",
+            "name": "TXD_B",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "5",
+            "name": "START_B",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "6",
+            "name": "READY_B",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "7",
+            "name": "LOCK_OUT",
+            "role": "out",
+            "description": "Блокировка"
+          },
+          {
+            "pin": "8",
+            "name": "LOCK_IN",
+            "role": "in",
+            "description": "Блокировка"
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X4",
+        "type": "TEST-PWR-4",
+        "node": "N5",
+        "label": "Питание",
+        "signals": [],
+        "position": null
+      }
+    ],
+    "splices": [
+      {
+        "id": "SP1",
+        "node": "N2",
+        "label": "Земля",
+        "position": null
+      },
+      {
+        "id": "SP2",
+        "node": "N6",
+        "label": "+24V",
+        "position": null
+      }
+    ],
+    "cables": [
+      {
+        "id": "W1",
+        "type": "TEST-CABLE-4X0.25"
+      },
+      {
+        "id": "W2",
+        "type": "TEST-CABLE-4X0.25"
+      }
+    ],
+    "wires": [
+      {
+        "id": "L1",
+        "color": "RD",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-RD"
+      },
+      {
+        "id": "L2",
+        "color": "RD",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-RD"
+      },
+      {
+        "id": "L3",
+        "color": "RD",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-RD"
+      },
+      {
+        "id": "L4",
+        "color": "BK",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-BK"
+      },
+      {
+        "id": "L5",
+        "color": "BK",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-BK"
+      },
+      {
+        "id": "L6",
+        "color": "BK",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-BK"
+      },
+      {
+        "id": "L7",
+        "color": "BK",
+        "area_mm2": 1.0,
+        "part_number": "TEST-WIRE-1-BK"
+      },
+      {
+        "id": "L8",
+        "color": "GY",
+        "area_mm2": 0.5,
+        "part_number": "TEST-WIRE-0.5-GY"
+      },
+      {
+        "id": "L9",
+        "color": "OG",
+        "area_mm2": 0.5,
+        "part_number": "TEST-WIRE-0.5-OG"
+      }
+    ],
+    "connections": [
+      {
+        "id": "C1",
+        "conductor": {
+          "cable": "W1",
+          "core": "1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "1"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "3"
+        },
+        "extra_length_mm": 30.0
+      },
+      {
+        "id": "C2",
+        "conductor": {
+          "cable": "W1",
+          "core": "2"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "2"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "4"
+        },
+        "extra_length_mm": 30.0
+      },
+      {
+        "id": "C3",
+        "conductor": {
+          "cable": "W1",
+          "core": "3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "3"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "5"
+        },
+        "extra_length_mm": 30.0
+      },
+      {
+        "id": "C4",
+        "conductor": {
+          "cable": "W1",
+          "core": "4"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "4"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "6"
+        },
+        "extra_length_mm": 30.0
+      },
+      {
+        "id": "C5",
+        "conductor": {
+          "shield": "W1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "9"
+        },
+        "end": {
+          "node": "N3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C6",
+        "conductor": {
+          "cable": "W2",
+          "core": "1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "5"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C7",
+        "conductor": {
+          "cable": "W2",
+          "core": "2"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "6"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "4"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C8",
+        "conductor": {
+          "cable": "W2",
+          "core": "3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "10"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "5"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C9",
+        "conductor": {
+          "cable": "W2",
+          "core": "4"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "11"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "6"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C10",
+        "conductor": {
+          "shield": "W2"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "node": "N4"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C11",
+        "conductor": {
+          "wire": "L1"
+        },
+        "start": {
+          "connector": "X4",
+          "pin": "1"
+        },
+        "end": {
+          "splice": "SP2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C12",
+        "conductor": {
+          "wire": "L2"
+        },
+        "start": {
+          "splice": "SP2"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C13",
+        "conductor": {
+          "wire": "L3"
+        },
+        "start": {
+          "splice": "SP2"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C14",
+        "conductor": {
+          "wire": "L4"
+        },
+        "start": {
+          "connector": "X4",
+          "pin": "2"
+        },
+        "end": {
+          "splice": "SP1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C15",
+        "conductor": {
+          "wire": "L5"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X1",
+          "pin": "8"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C16",
+        "conductor": {
+          "wire": "L6"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C17",
+        "conductor": {
+          "wire": "L7"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C18",
+        "conductor": {
+          "wire": "L8"
+        },
+        "start": {
+          "connector": "X3",
+          "pin": "7"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "8"
+        },
+        "extra_length_mm": 60.0
+      },
+      {
+        "id": "C19",
+        "conductor": {
+          "wire": "L9"
+        },
+        "start": {
+          "connector": "X4",
+          "pin": "3"
+        },
+        "end": {
+          "connector": "X1",
+          "pin": "7"
+        },
+        "extra_length_mm": 0.0
+      }
+    ],
+    "accessories": [
+      {
+        "id": "P1",
+        "kind": "terminal",
+        "part_number": "TEST-TERM-1.0",
+        "manufacturer": "TEST",
+        "description": "Терминал 0,5–1,5 мм²",
+        "quantity": 3.0,
+        "unit": "pcs",
+        "target": {
+          "connector": "X4"
+        },
+        "area_min_mm2": 0.5,
+        "area_max_mm2": 1.5
+      },
+      {
+        "id": "P2",
+        "kind": "backshell",
+        "part_number": "TEST-SHELL-15",
+        "manufacturer": "TEST",
+        "description": "Корпус",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "target": {
+          "connector": "X1"
+        },
+        "area_min_mm2": null,
+        "area_max_mm2": null
+      },
+      {
+        "id": "P3",
+        "kind": "conduit",
+        "part_number": "TEST-CONDUIT-12",
+        "manufacturer": "TEST",
+        "description": "Гофра 12 мм",
+        "quantity": 800.0,
+        "unit": "mm",
+        "target": {
+          "segment": "S1"
+        },
+        "area_min_mm2": null,
+        "area_max_mm2": null
+      },
+      {
+        "id": "P4",
+        "kind": "conduit",
+        "part_number": "TEST-CONDUIT-12",
+        "manufacturer": "TEST",
+        "description": "Гофра 12 мм",
+        "quantity": 650.0,
+        "unit": "mm",
+        "target": {
+          "segment": "S3"
+        },
+        "area_min_mm2": null,
+        "area_max_mm2": null
+      },
+      {
+        "id": "P5",
+        "kind": "tie",
+        "part_number": "TEST-TIE",
+        "manufacturer": "TEST",
+        "description": "Стяжка",
+        "quantity": 6.0,
+        "unit": "pcs",
+        "target": null,
+        "area_min_mm2": null,
+        "area_max_mm2": null
+      }
+    ],
+    "drawing": {
+      "look": 2,
+      "view": "schematic",
+      "hide_unused_pins": false,
+      "language": "ru",
+      "pinout_table": false,
+      "connection_table": true,
+      "style": "sheet",
+      "sheet": null
+    },
+    "disabled_checks": [],
+    "slack": {
+      "extra_mm": 20.0,
+      "percent": 3.0,
+      "extra_place": "splice"
+    },
+    "label_template": ""
+  }
+}

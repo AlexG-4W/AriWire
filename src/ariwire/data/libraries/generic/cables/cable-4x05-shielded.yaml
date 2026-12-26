@@ -1,0 +1,9 @@
+# Core colours follow DIN 47100, codes follow IEC 60757.
+part_number: CABLE-4X0.5-SHIELDED
+description: 4 x 0.5 mm², shielded
+shielded: true
+cores:
+  - { id: "1", color: WH, area_mm2: 0.5 }
+  - { id: "2", color: BN, area_mm2: 0.5 }
+  - { id: "3", color: GN, area_mm2: 0.5 }
+  - { id: "4", color: YE, area_mm2: 0.5 }

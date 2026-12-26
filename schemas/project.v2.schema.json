@@ -1,0 +1,1569 @@
+{
+  "$defs": {
+    "Accessory": {
+      "additionalProperties": false,
+      "description": "A part without pins, such as a terminal, a seal, a conduit or a label.\n\n``target`` is ``None`` for a part of the whole harness. The two areas are the range of wire\ncross-sections that a terminal accepts.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/$defs/AccessoryKind"
+        },
+        "part_number": {
+          "minLength": 1,
+          "title": "Part Number",
+          "type": "string"
+        },
+        "manufacturer": {
+          "default": "",
+          "title": "Manufacturer",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "quantity": {
+          "default": 1.0,
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "unit": {
+          "$ref": "#/$defs/Unit",
+          "default": "pcs"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PinRef"
+            },
+            {
+              "$ref": "#/$defs/ConnectorRef"
+            },
+            {
+              "$ref": "#/$defs/SegmentRef"
+            },
+            {
+              "$ref": "#/$defs/SpliceRef"
+            },
+            {
+              "$ref": "#/$defs/CableRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target"
+        },
+        "area_min_mm2": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Area Min Mm2"
+        },
+        "area_max_mm2": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Area Max Mm2"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "part_number"
+      ],
+      "title": "Accessory",
+      "type": "object"
+    },
+    "AccessoryKind": {
+      "description": "Kind of an accessory.",
+      "enum": [
+        "terminal",
+        "seal",
+        "backshell",
+        "conduit",
+        "label",
+        "tie",
+        "other"
+      ],
+      "title": "AccessoryKind",
+      "type": "string"
+    },
+    "Cable": {
+      "additionalProperties": false,
+      "description": "A multi-core cable used in the harness.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "minLength": 1,
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "title": "Cable",
+      "type": "object"
+    },
+    "CableRef": {
+      "additionalProperties": false,
+      "description": "Owner of an accessory: a whole cable.",
+      "properties": {
+        "cable": {
+          "minLength": 1,
+          "title": "Cable",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cable"
+      ],
+      "title": "CableRef",
+      "type": "object"
+    },
+    "CableType": {
+      "additionalProperties": false,
+      "description": "A multi-core cable from a catalogue.",
+      "properties": {
+        "part_number": {
+          "minLength": 1,
+          "title": "Part Number",
+          "type": "string"
+        },
+        "manufacturer": {
+          "default": "",
+          "title": "Manufacturer",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "shielded": {
+          "default": false,
+          "title": "Shielded",
+          "type": "boolean"
+        },
+        "outer_diameter_mm": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Outer Diameter Mm"
+        },
+        "cores": {
+          "items": {
+            "$ref": "#/$defs/Core"
+          },
+          "minItems": 1,
+          "title": "Cores",
+          "type": "array"
+        }
+      },
+      "required": [
+        "part_number",
+        "cores"
+      ],
+      "title": "CableType",
+      "type": "object"
+    },
+    "Connection": {
+      "additionalProperties": false,
+      "description": "One conductor between two end points.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "conductor": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CoreRef"
+            },
+            {
+              "$ref": "#/$defs/WireRef"
+            },
+            {
+              "$ref": "#/$defs/ShieldRef"
+            }
+          ],
+          "title": "Conductor"
+        },
+        "start": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PinRef"
+            },
+            {
+              "$ref": "#/$defs/SpliceRef"
+            },
+            {
+              "$ref": "#/$defs/FreeEnd"
+            }
+          ],
+          "title": "Start"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PinRef"
+            },
+            {
+              "$ref": "#/$defs/SpliceRef"
+            },
+            {
+              "$ref": "#/$defs/FreeEnd"
+            }
+          ],
+          "title": "End"
+        },
+        "extra_length_mm": {
+          "default": 0.0,
+          "minimum": 0,
+          "title": "Extra Length Mm",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "conductor",
+        "start",
+        "end"
+      ],
+      "title": "Connection",
+      "type": "object"
+    },
+    "Connector": {
+      "additionalProperties": false,
+      "description": "A connector used in the harness.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "minLength": 1,
+          "title": "Type",
+          "type": "string"
+        },
+        "node": {
+          "minLength": 1,
+          "title": "Node",
+          "type": "string"
+        },
+        "label": {
+          "default": "",
+          "title": "Label",
+          "type": "string"
+        },
+        "signals": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/PinSignal"
+          },
+          "title": "Signals",
+          "type": "array"
+        },
+        "position": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Position"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "node"
+      ],
+      "title": "Connector",
+      "type": "object"
+    },
+    "ConnectorRef": {
+      "additionalProperties": false,
+      "description": "Owner of an accessory: a whole connector.",
+      "properties": {
+        "connector": {
+          "minLength": 1,
+          "title": "Connector",
+          "type": "string"
+        }
+      },
+      "required": [
+        "connector"
+      ],
+      "title": "ConnectorRef",
+      "type": "object"
+    },
+    "ConnectorType": {
+      "additionalProperties": false,
+      "description": "A connector from a catalogue with everything that a drawing needs.",
+      "properties": {
+        "part_number": {
+          "minLength": 1,
+          "title": "Part Number",
+          "type": "string"
+        },
+        "manufacturer": {
+          "default": "",
+          "title": "Manufacturer",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "pins": {
+          "items": {
+            "$ref": "#/$defs/Pin"
+          },
+          "minItems": 1,
+          "title": "Pins",
+          "type": "array"
+        },
+        "image": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image"
+        },
+        "points": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/PicturePoint"
+          },
+          "title": "Points",
+          "type": "array"
+        },
+        "picture": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Picture"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "part_number",
+        "pins"
+      ],
+      "title": "ConnectorType",
+      "type": "object"
+    },
+    "Core": {
+      "additionalProperties": false,
+      "description": "One conductor inside a cable type.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "color": {
+          "default": "",
+          "title": "Color",
+          "type": "string"
+        },
+        "area_mm2": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Area Mm2"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "Core",
+      "type": "object"
+    },
+    "CoreRef": {
+      "additionalProperties": false,
+      "description": "Conductor of a connection: one core of a cable.",
+      "properties": {
+        "cable": {
+          "minLength": 1,
+          "title": "Cable",
+          "type": "string"
+        },
+        "core": {
+          "minLength": 1,
+          "title": "Core",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cable",
+        "core"
+      ],
+      "title": "CoreRef",
+      "type": "object"
+    },
+    "DisabledCheck": {
+      "additionalProperties": false,
+      "description": "A rule whose warnings are disabled in this project, with the reason.",
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "reason"
+      ],
+      "title": "DisabledCheck",
+      "type": "object"
+    },
+    "DrawingOptions": {
+      "additionalProperties": false,
+      "description": "Options of the drawing (docs/adr/0010-looks.md).",
+      "properties": {
+        "look": {
+          "default": 2,
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Look",
+          "type": "integer"
+        },
+        "view": {
+          "default": "schematic",
+          "enum": [
+            "schematic",
+            "topology"
+          ],
+          "title": "View",
+          "type": "string"
+        },
+        "hide_unused_pins": {
+          "default": false,
+          "title": "Hide Unused Pins",
+          "type": "boolean"
+        },
+        "language": {
+          "default": "en",
+          "enum": [
+            "en",
+            "ru"
+          ],
+          "title": "Language",
+          "type": "string"
+        },
+        "pinout_table": {
+          "default": false,
+          "title": "Pinout Table",
+          "type": "boolean"
+        },
+        "connection_table": {
+          "default": false,
+          "title": "Connection Table",
+          "type": "boolean"
+        },
+        "style": {
+          "default": "",
+          "title": "Style",
+          "type": "string"
+        },
+        "sheet": {
+          "anyOf": [
+            {
+              "enum": [
+                "A4",
+                "A3",
+                "A2",
+                "A1",
+                "A0"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sheet"
+        }
+      },
+      "title": "DrawingOptions",
+      "type": "object"
+    },
+    "ExtraPlace": {
+      "description": "The end of a conductor at which its extra length is needed.",
+      "enum": [
+        "connector",
+        "splice",
+        "both"
+      ],
+      "title": "ExtraPlace",
+      "type": "string"
+    },
+    "FreeEnd": {
+      "additionalProperties": false,
+      "description": "End point of a connection: an unconnected conductor end at a node.",
+      "properties": {
+        "node": {
+          "minLength": 1,
+          "title": "Node",
+          "type": "string"
+        }
+      },
+      "required": [
+        "node"
+      ],
+      "title": "FreeEnd",
+      "type": "object"
+    },
+    "Harness": {
+      "additionalProperties": false,
+      "description": "A complete harness.\n\nThe types it uses are stored inside, so an old drawing does not change when a parts library is\nupdated or missing (docs/adr/0005-parts-inside-project.md).",
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "number": {
+          "default": "",
+          "title": "Number",
+          "type": "string"
+        },
+        "revision": {
+          "default": "",
+          "title": "Revision",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "customer": {
+          "default": "",
+          "title": "Customer",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "title": "Author",
+          "type": "string"
+        },
+        "checked_by": {
+          "default": "",
+          "title": "Checked By",
+          "type": "string"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "revisions": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Revision"
+          },
+          "title": "Revisions",
+          "type": "array"
+        },
+        "notes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "connector_types": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ConnectorType"
+          },
+          "title": "Connector Types",
+          "type": "array"
+        },
+        "cable_types": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CableType"
+          },
+          "title": "Cable Types",
+          "type": "array"
+        },
+        "nodes": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Node"
+          },
+          "title": "Nodes",
+          "type": "array"
+        },
+        "segments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Segment"
+          },
+          "title": "Segments",
+          "type": "array"
+        },
+        "connectors": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Connector"
+          },
+          "title": "Connectors",
+          "type": "array"
+        },
+        "splices": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Splice"
+          },
+          "title": "Splices",
+          "type": "array"
+        },
+        "cables": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Cable"
+          },
+          "title": "Cables",
+          "type": "array"
+        },
+        "wires": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Wire"
+          },
+          "title": "Wires",
+          "type": "array"
+        },
+        "connections": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Connection"
+          },
+          "title": "Connections",
+          "type": "array"
+        },
+        "accessories": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Accessory"
+          },
+          "title": "Accessories",
+          "type": "array"
+        },
+        "drawing": {
+          "$ref": "#/$defs/DrawingOptions",
+          "default": {
+            "look": 2,
+            "view": "schematic",
+            "hide_unused_pins": false,
+            "language": "en",
+            "pinout_table": false,
+            "connection_table": false,
+            "style": "",
+            "sheet": null
+          }
+        },
+        "disabled_checks": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/DisabledCheck"
+          },
+          "title": "Disabled Checks",
+          "type": "array"
+        },
+        "slack": {
+          "$ref": "#/$defs/Slack",
+          "default": {
+            "extra_mm": 0.0,
+            "percent": 0.0,
+            "extra_length_place": "connector"
+          }
+        },
+        "label_template": {
+          "default": "",
+          "title": "Label Template",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Harness",
+      "type": "object"
+    },
+    "Node": {
+      "additionalProperties": false,
+      "description": "A point of the harness: a connector position or a branch.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "default": "",
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "Node",
+      "type": "object"
+    },
+    "Picture": {
+      "additionalProperties": false,
+      "description": "Shapes on an area of the given size.",
+      "properties": {
+        "width": {
+          "exclusiveMinimum": 0,
+          "title": "Width",
+          "type": "number"
+        },
+        "height": {
+          "exclusiveMinimum": 0,
+          "title": "Height",
+          "type": "number"
+        },
+        "shapes": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "arc": "#/$defs/PictureArc",
+                "circle": "#/$defs/PictureCircle",
+                "image": "#/$defs/PictureImage",
+                "line": "#/$defs/PictureLine",
+                "text": "#/$defs/PictureText"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/PictureLine"
+              },
+              {
+                "$ref": "#/$defs/PictureCircle"
+              },
+              {
+                "$ref": "#/$defs/PictureArc"
+              },
+              {
+                "$ref": "#/$defs/PictureText"
+              },
+              {
+                "$ref": "#/$defs/PictureImage"
+              }
+            ]
+          },
+          "title": "Shapes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "shapes"
+      ],
+      "title": "Picture",
+      "type": "object"
+    },
+    "PictureArc": {
+      "additionalProperties": false,
+      "description": "A circular arc, clockwise from ``start`` to ``end`` in degrees; 0 points right.\n\n``end`` is larger than ``start``, by at most 360, because file formats interpret other angles\ndifferently.",
+      "properties": {
+        "kind": {
+          "const": "arc",
+          "default": "arc",
+          "title": "Kind",
+          "type": "string"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "radius": {
+          "exclusiveMinimum": 0,
+          "title": "Radius",
+          "type": "number"
+        },
+        "start": {
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "title": "End",
+          "type": "number"
+        },
+        "width": {
+          "default": 0.25,
+          "minimum": 0,
+          "title": "Width",
+          "type": "number"
+        },
+        "color": {
+          "default": "#000000",
+          "pattern": "^#[0-9a-f]{6}$",
+          "title": "Color",
+          "type": "string"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "radius",
+        "start",
+        "end"
+      ],
+      "title": "PictureArc",
+      "type": "object"
+    },
+    "PictureCircle": {
+      "additionalProperties": false,
+      "description": "A circle; ``x`` and ``y`` are its centre.",
+      "properties": {
+        "kind": {
+          "const": "circle",
+          "default": "circle",
+          "title": "Kind",
+          "type": "string"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "radius": {
+          "exclusiveMinimum": 0,
+          "title": "Radius",
+          "type": "number"
+        },
+        "width": {
+          "default": 0.25,
+          "minimum": 0,
+          "title": "Width",
+          "type": "number"
+        },
+        "color": {
+          "default": "#000000",
+          "pattern": "^#[0-9a-f]{6}$",
+          "title": "Color",
+          "type": "string"
+        },
+        "fill": {
+          "anyOf": [
+            {
+              "pattern": "^#[0-9a-f]{6}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fill"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "radius"
+      ],
+      "title": "PictureCircle",
+      "type": "object"
+    },
+    "PictureImage": {
+      "additionalProperties": false,
+      "description": "An image that fills a rectangle; ``x`` and ``y`` are its top left corner.\n\n``data`` is a PNG or JPEG file in base64: at most 1200 pixels wide and high, at most 500 000\nbytes, without metadata. ``angle`` rotates it clockwise about ``x`` and ``y``, in degrees.",
+      "properties": {
+        "kind": {
+          "const": "image",
+          "default": "image",
+          "title": "Kind",
+          "type": "string"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "width": {
+          "exclusiveMinimum": 0,
+          "title": "Width",
+          "type": "number"
+        },
+        "height": {
+          "exclusiveMinimum": 0,
+          "title": "Height",
+          "type": "number"
+        },
+        "data": {
+          "contentEncoding": "base64",
+          "title": "Data",
+          "type": "string"
+        },
+        "angle": {
+          "default": 0.0,
+          "title": "Angle",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height",
+        "data"
+      ],
+      "title": "PictureImage",
+      "type": "object"
+    },
+    "PictureLine": {
+      "additionalProperties": false,
+      "description": "A line through two or more points; with ``fill`` it is a closed filled area.",
+      "properties": {
+        "kind": {
+          "const": "line",
+          "default": "line",
+          "title": "Kind",
+          "type": "string"
+        },
+        "points": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "minItems": 2,
+          "title": "Points",
+          "type": "array"
+        },
+        "width": {
+          "default": 0.25,
+          "minimum": 0,
+          "title": "Width",
+          "type": "number"
+        },
+        "color": {
+          "default": "#000000",
+          "pattern": "^#[0-9a-f]{6}$",
+          "title": "Color",
+          "type": "string"
+        },
+        "fill": {
+          "anyOf": [
+            {
+              "pattern": "^#[0-9a-f]{6}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fill"
+        }
+      },
+      "required": [
+        "points"
+      ],
+      "title": "PictureLine",
+      "type": "object"
+    },
+    "PicturePoint": {
+      "additionalProperties": false,
+      "description": "A connection point defined by the author of the picture; a hint for pin positions.",
+      "properties": {
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "PicturePoint",
+      "type": "object"
+    },
+    "PictureText": {
+      "additionalProperties": false,
+      "description": "One line of text; ``y`` is the baseline.\n\n``angle`` rotates it clockwise about ``x`` and ``y``, in degrees.",
+      "properties": {
+        "kind": {
+          "const": "text",
+          "default": "text",
+          "title": "Kind",
+          "type": "string"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "size": {
+          "default": 2.5,
+          "exclusiveMinimum": 0,
+          "title": "Size",
+          "type": "number"
+        },
+        "color": {
+          "default": "#000000",
+          "pattern": "^#[0-9a-f]{6}$",
+          "title": "Color",
+          "type": "string"
+        },
+        "angle": {
+          "default": 0.0,
+          "title": "Angle",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "text"
+      ],
+      "title": "PictureText",
+      "type": "object"
+    },
+    "Pin": {
+      "additionalProperties": false,
+      "description": "One pin position of a connector type.",
+      "properties": {
+        "number": {
+          "minLength": 1,
+          "title": "Number",
+          "type": "string"
+        },
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PinRole"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "number"
+      ],
+      "title": "Pin",
+      "type": "object"
+    },
+    "PinRef": {
+      "additionalProperties": false,
+      "description": "End point of a connection: a pin of a connector.",
+      "properties": {
+        "connector": {
+          "minLength": 1,
+          "title": "Connector",
+          "type": "string"
+        },
+        "pin": {
+          "minLength": 1,
+          "title": "Pin",
+          "type": "string"
+        }
+      },
+      "required": [
+        "connector",
+        "pin"
+      ],
+      "title": "PinRef",
+      "type": "object"
+    },
+    "PinRole": {
+      "description": "Function of a pin, seen from the device that the connector belongs to.",
+      "enum": [
+        "in",
+        "out",
+        "io",
+        "pwr",
+        "gnd"
+      ],
+      "title": "PinRole",
+      "type": "string"
+    },
+    "PinSignal": {
+      "additionalProperties": false,
+      "description": "The signal of one pin in this harness; overrides the name from the type.",
+      "properties": {
+        "pin": {
+          "minLength": 1,
+          "title": "Pin",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PinRole"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "pin",
+        "name"
+      ],
+      "title": "PinSignal",
+      "type": "object"
+    },
+    "Position": {
+      "additionalProperties": false,
+      "description": "Position of a block on the schematic (docs/adr/0013-positions.md).\n\nColumns are counted from the left, ``y`` is the distance from the top in millimetres. A block is\nmoved down if its place is occupied.",
+      "properties": {
+        "column": {
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Column",
+          "type": "integer"
+        },
+        "y": {
+          "maximum": 100000,
+          "minimum": 0,
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "column",
+        "y"
+      ],
+      "title": "Position",
+      "type": "object"
+    },
+    "Revision": {
+      "additionalProperties": false,
+      "description": "One row of the revision table.",
+      "properties": {
+        "revision": {
+          "minLength": 1,
+          "title": "Revision",
+          "type": "string"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "title": "Author",
+          "type": "string"
+        }
+      },
+      "required": [
+        "revision"
+      ],
+      "title": "Revision",
+      "type": "object"
+    },
+    "Segment": {
+      "additionalProperties": false,
+      "description": "A section of the harness between two nodes; a length of ``None`` is unknown.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "start": {
+          "minLength": 1,
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "minLength": 1,
+          "title": "End",
+          "type": "string"
+        },
+        "length_mm": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Length Mm"
+        }
+      },
+      "required": [
+        "id",
+        "start",
+        "end"
+      ],
+      "title": "Segment",
+      "type": "object"
+    },
+    "SegmentRef": {
+      "additionalProperties": false,
+      "description": "Owner of an accessory: a segment.",
+      "properties": {
+        "segment": {
+          "minLength": 1,
+          "title": "Segment",
+          "type": "string"
+        }
+      },
+      "required": [
+        "segment"
+      ],
+      "title": "SegmentRef",
+      "type": "object"
+    },
+    "ShieldRef": {
+      "additionalProperties": false,
+      "description": "Conductor of a connection: the shield of a cable.\n\nThe field is not called ``cable``, because a core reference without its core would then silently\nbe read as a shield.",
+      "properties": {
+        "shield": {
+          "minLength": 1,
+          "title": "Shield",
+          "type": "string"
+        }
+      },
+      "required": [
+        "shield"
+      ],
+      "title": "ShieldRef",
+      "type": "object"
+    },
+    "Slack": {
+      "additionalProperties": false,
+      "description": "Length allowance that is added to every conductor when it is cut.\n\n``extra_length_place`` refers to ``extra_length_mm`` of single connections. It matters only for\na cable whose cores meet at a splice inside it: an extra length at the splice does not make the\ncable longer.",
+      "properties": {
+        "extra_mm": {
+          "default": 0.0,
+          "maximum": 100000,
+          "minimum": 0,
+          "title": "Extra Mm",
+          "type": "number"
+        },
+        "percent": {
+          "default": 0.0,
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Percent",
+          "type": "number"
+        },
+        "extra_length_place": {
+          "$ref": "#/$defs/ExtraPlace",
+          "default": "connector"
+        }
+      },
+      "title": "Slack",
+      "type": "object"
+    },
+    "Splice": {
+      "additionalProperties": false,
+      "description": "A permanent joint of several conductors.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "node": {
+          "minLength": 1,
+          "title": "Node",
+          "type": "string"
+        },
+        "label": {
+          "default": "",
+          "title": "Label",
+          "type": "string"
+        },
+        "position": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Position"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "id",
+        "node"
+      ],
+      "title": "Splice",
+      "type": "object"
+    },
+    "SpliceRef": {
+      "additionalProperties": false,
+      "description": "End point of a connection: a splice.",
+      "properties": {
+        "splice": {
+          "minLength": 1,
+          "title": "Splice",
+          "type": "string"
+        }
+      },
+      "required": [
+        "splice"
+      ],
+      "title": "SpliceRef",
+      "type": "object"
+    },
+    "Unit": {
+      "description": "Unit of a quantity.",
+      "enum": [
+        "pcs",
+        "mm"
+      ],
+      "title": "Unit",
+      "type": "string"
+    },
+    "Wire": {
+      "additionalProperties": false,
+      "description": "A single loose wire.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "color": {
+          "default": "",
+          "title": "Color",
+          "type": "string"
+        },
+        "area_mm2": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Area Mm2"
+        },
+        "outer_diameter_mm": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Outer Diameter Mm"
+        },
+        "part_number": {
+          "default": "",
+          "title": "Part Number",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "Wire",
+      "type": "object"
+    },
+    "WireRef": {
+      "additionalProperties": false,
+      "description": "Conductor of a connection: a loose wire.",
+      "properties": {
+        "wire": {
+          "minLength": 1,
+          "title": "Wire",
+          "type": "string"
+        }
+      },
+      "required": [
+        "wire"
+      ],
+      "title": "WireRef",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "The complete content of a project file.",
+  "properties": {
+    "format": {
+      "const": "ariwire",
+      "title": "Format",
+      "type": "string"
+    },
+    "schema_version": {
+      "maximum": 2,
+      "minimum": 2,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "harness": {
+      "$ref": "#/$defs/Harness"
+    }
+  },
+  "required": [
+    "format",
+    "schema_version",
+    "harness"
+  ],
+  "title": "ProjectFile",
+  "type": "object"
+}

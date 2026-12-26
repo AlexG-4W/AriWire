@@ -1,0 +1,1647 @@
+{
+  "format": "ariwire",
+  "schema_version": 2,
+  "harness": {
+    "name": "Servo axis, sensor harness",
+    "number": "AX-100",
+    "revision": "A",
+    "description": "Example project, all data are invented",
+    "customer": "",
+    "author": "A. Author",
+    "checked_by": "",
+    "date": "2026-12-26",
+    "revisions": [
+      {
+        "revision": "A",
+        "date": "2026-12-26",
+        "description": "First issue",
+        "author": "A. Author"
+      }
+    ],
+    "notes": [
+      "Connect the shield of W1 at the controller only.",
+      "Label both ends of each cable."
+    ],
+    "connector_types": [
+      {
+        "part_number": "DSUB-15",
+        "manufacturer": "",
+        "description": "D-Sub, 15 contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "3",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "4",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "5",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "6",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "7",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "8",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "9",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "10",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "11",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "12",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "13",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "14",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "15",
+            "name": "",
+            "role": null,
+            "description": ""
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": {
+          "width": 40.0,
+          "height": 14.0,
+          "shapes": [
+            {
+              "kind": "line",
+              "points": [
+                [
+                  1.2,
+                  0.2
+                ],
+                [
+                  38.8,
+                  0.2
+                ],
+                [
+                  39.183,
+                  0.276
+                ],
+                [
+                  39.507,
+                  0.493
+                ],
+                [
+                  39.724,
+                  0.817
+                ],
+                [
+                  39.8,
+                  1.2
+                ],
+                [
+                  39.8,
+                  12.8
+                ],
+                [
+                  39.724,
+                  13.183
+                ],
+                [
+                  39.507,
+                  13.507
+                ],
+                [
+                  39.183,
+                  13.724
+                ],
+                [
+                  38.8,
+                  13.8
+                ],
+                [
+                  1.2,
+                  13.8
+                ],
+                [
+                  0.817,
+                  13.724
+                ],
+                [
+                  0.493,
+                  13.507
+                ],
+                [
+                  0.276,
+                  13.183
+                ],
+                [
+                  0.2,
+                  12.8
+                ],
+                [
+                  0.2,
+                  1.2
+                ],
+                [
+                  0.276,
+                  0.817
+                ],
+                [
+                  0.493,
+                  0.493
+                ],
+                [
+                  0.817,
+                  0.276
+                ],
+                [
+                  1.2,
+                  0.2
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "circle",
+              "x": 3.4,
+              "y": 7.0,
+              "radius": 1.5,
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "circle",
+              "x": 36.6,
+              "y": 7.0,
+              "radius": 1.5,
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "line",
+              "points": [
+                [
+                  7.2,
+                  1.6
+                ],
+                [
+                  32.8,
+                  1.6
+                ],
+                [
+                  31.0,
+                  12.4
+                ],
+                [
+                  9.0,
+                  12.4
+                ],
+                [
+                  7.2,
+                  1.6
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "circle",
+              "x": 10.3,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 9.811,
+              "y": 4.0,
+              "text": "1",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 13.07,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 15.84,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 18.61,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 21.38,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 24.15,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 26.92,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 29.69,
+              "y": 5.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 29.201,
+              "y": 4.0,
+              "text": "8",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 11.7,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 11.211,
+              "y": 8.6,
+              "text": "9",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 14.47,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 17.24,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 20.01,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 22.78,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 25.55,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "circle",
+              "x": 28.32,
+              "y": 9.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 27.343,
+              "y": 8.6,
+              "text": "15",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "part_number": "CIRC-5",
+        "manufacturer": "",
+        "description": "Circular, 5 contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "+5V",
+            "role": "pwr",
+            "description": "Supply"
+          },
+          {
+            "number": "2",
+            "name": "ENC_A",
+            "role": "out",
+            "description": "Channel A"
+          },
+          {
+            "number": "3",
+            "name": "GND",
+            "role": "gnd",
+            "description": "Ground"
+          },
+          {
+            "number": "4",
+            "name": "ENC_B",
+            "role": "out",
+            "description": "Channel B"
+          },
+          {
+            "number": "5",
+            "name": "ENC_Z",
+            "role": "out",
+            "description": "Zero pulse"
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": {
+          "width": 16.0,
+          "height": 16.0,
+          "shapes": [
+            {
+              "kind": "circle",
+              "x": 8.0,
+              "y": 8.0,
+              "radius": 7.8,
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "circle",
+              "x": 8.0,
+              "y": 8.0,
+              "radius": 6.1,
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "line",
+              "points": [
+                [
+                  7.2,
+                  1.98
+                ],
+                [
+                  7.2,
+                  3.2
+                ],
+                [
+                  8.8,
+                  3.2
+                ],
+                [
+                  8.8,
+                  1.98
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "circle",
+              "x": 5.6,
+              "y": 6.4,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 5.111,
+              "y": 5.2,
+              "text": "1",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 10.4,
+              "y": 6.4,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 9.911,
+              "y": 5.2,
+              "text": "2",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 10.4,
+              "y": 11.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 9.911,
+              "y": 10.0,
+              "text": "3",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 5.6,
+              "y": 11.2,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 5.111,
+              "y": 10.0,
+              "text": "4",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 8.0,
+              "y": 8.8,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 7.511,
+              "y": 7.6,
+              "text": "5",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "part_number": "CIRC-3",
+        "manufacturer": "",
+        "description": "Circular, 3 contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "3",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "4",
+            "name": "",
+            "role": null,
+            "description": ""
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": {
+          "width": 16.0,
+          "height": 16.0,
+          "shapes": [
+            {
+              "kind": "circle",
+              "x": 8.0,
+              "y": 8.0,
+              "radius": 7.8,
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "circle",
+              "x": 8.0,
+              "y": 8.0,
+              "radius": 6.1,
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "line",
+              "points": [
+                [
+                  7.2,
+                  1.98
+                ],
+                [
+                  7.2,
+                  3.2
+                ],
+                [
+                  8.8,
+                  3.2
+                ],
+                [
+                  8.8,
+                  1.98
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "circle",
+              "x": 5.4,
+              "y": 7.0,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 4.911,
+              "y": 5.8,
+              "text": "1",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 10.6,
+              "y": 7.0,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 10.111,
+              "y": 5.8,
+              "text": "3",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 8.0,
+              "y": 11.4,
+              "radius": 0.75,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 7.511,
+              "y": 10.2,
+              "text": "4",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "part_number": "PWR-2",
+        "manufacturer": "",
+        "description": "Rectangular, 2 contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Sensor supply"
+          },
+          {
+            "number": "2",
+            "name": "0V",
+            "role": "gnd",
+            "description": "Sensor ground"
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": {
+          "width": 16.0,
+          "height": 11.0,
+          "shapes": [
+            {
+              "kind": "line",
+              "points": [
+                [
+                  1.0,
+                  1.2
+                ],
+                [
+                  15.0,
+                  1.2
+                ],
+                [
+                  15.306,
+                  1.261
+                ],
+                [
+                  15.566,
+                  1.434
+                ],
+                [
+                  15.739,
+                  1.694
+                ],
+                [
+                  15.8,
+                  2.0
+                ],
+                [
+                  15.8,
+                  10.0
+                ],
+                [
+                  15.739,
+                  10.306
+                ],
+                [
+                  15.566,
+                  10.566
+                ],
+                [
+                  15.306,
+                  10.739
+                ],
+                [
+                  15.0,
+                  10.8
+                ],
+                [
+                  1.0,
+                  10.8
+                ],
+                [
+                  0.694,
+                  10.739
+                ],
+                [
+                  0.434,
+                  10.566
+                ],
+                [
+                  0.261,
+                  10.306
+                ],
+                [
+                  0.2,
+                  10.0
+                ],
+                [
+                  0.2,
+                  2.0
+                ],
+                [
+                  0.261,
+                  1.694
+                ],
+                [
+                  0.434,
+                  1.434
+                ],
+                [
+                  0.694,
+                  1.261
+                ],
+                [
+                  1.0,
+                  1.2
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "line",
+              "points": [
+                [
+                  6.0,
+                  0.2
+                ],
+                [
+                  10.0,
+                  0.2
+                ],
+                [
+                  10.0,
+                  1.2
+                ],
+                [
+                  6.0,
+                  1.2
+                ],
+                [
+                  6.0,
+                  0.2
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#dfe3e8"
+            },
+            {
+              "kind": "line",
+              "points": [
+                [
+                  1.7,
+                  3.6
+                ],
+                [
+                  7.1,
+                  3.6
+                ],
+                [
+                  7.1,
+                  9.0
+                ],
+                [
+                  1.7,
+                  9.0
+                ],
+                [
+                  1.7,
+                  3.6
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "line",
+              "points": [
+                [
+                  8.9,
+                  3.6
+                ],
+                [
+                  14.3,
+                  3.6
+                ],
+                [
+                  14.3,
+                  9.0
+                ],
+                [
+                  8.9,
+                  9.0
+                ],
+                [
+                  8.9,
+                  3.6
+                ]
+              ],
+              "width": 0.25,
+              "color": "#000000",
+              "fill": "#ffffff"
+            },
+            {
+              "kind": "circle",
+              "x": 4.4,
+              "y": 6.9,
+              "radius": 1.1,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 3.911,
+              "y": 5.35,
+              "text": "1",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            },
+            {
+              "kind": "circle",
+              "x": 11.6,
+              "y": 6.9,
+              "radius": 1.1,
+              "width": 0.15,
+              "color": "#000000",
+              "fill": "#f2c14e"
+            },
+            {
+              "kind": "text",
+              "x": 11.111,
+              "y": 5.35,
+              "text": "2",
+              "size": 1.7,
+              "color": "#000000",
+              "angle": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "cable_types": [
+      {
+        "part_number": "CABLE-5X0.25-SH",
+        "manufacturer": "",
+        "description": "5 x 0.25 mm², shielded",
+        "shielded": true,
+        "outer_diameter_mm": 5.6,
+        "cores": [
+          {
+            "id": "1",
+            "color": "WH",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "2",
+            "color": "BN",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "3",
+            "color": "GN",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "4",
+            "color": "YE",
+            "area_mm2": 0.25
+          },
+          {
+            "id": "5",
+            "color": "GY",
+            "area_mm2": 0.25
+          }
+        ]
+      },
+      {
+        "part_number": "CABLE-3X0.34",
+        "manufacturer": "",
+        "description": "3 x 0.34 mm²",
+        "shielded": false,
+        "outer_diameter_mm": 4.4,
+        "cores": [
+          {
+            "id": "1",
+            "color": "BN",
+            "area_mm2": 0.34
+          },
+          {
+            "id": "2",
+            "color": "BU",
+            "area_mm2": 0.34
+          },
+          {
+            "id": "3",
+            "color": "BK",
+            "area_mm2": 0.34
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "N1",
+        "label": ""
+      },
+      {
+        "id": "N2",
+        "label": ""
+      },
+      {
+        "id": "N3",
+        "label": ""
+      },
+      {
+        "id": "N4",
+        "label": ""
+      },
+      {
+        "id": "N5",
+        "label": ""
+      },
+      {
+        "id": "N6",
+        "label": ""
+      },
+      {
+        "id": "N7",
+        "label": ""
+      }
+    ],
+    "segments": [
+      {
+        "id": "S1",
+        "start": "N1",
+        "end": "N2",
+        "length_mm": 250.0
+      },
+      {
+        "id": "S2",
+        "start": "N2",
+        "end": "N3",
+        "length_mm": 1800.0
+      },
+      {
+        "id": "S3",
+        "start": "N2",
+        "end": "N4",
+        "length_mm": 900.0
+      },
+      {
+        "id": "S4",
+        "start": "N4",
+        "end": "N5",
+        "length_mm": 300.0
+      },
+      {
+        "id": "S5",
+        "start": "N4",
+        "end": "N6",
+        "length_mm": 450.0
+      },
+      {
+        "id": "S6",
+        "start": "N2",
+        "end": "N7",
+        "length_mm": 400.0
+      }
+    ],
+    "connectors": [
+      {
+        "id": "X1",
+        "type": "DSUB-15",
+        "node": "N1",
+        "label": "Controller",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "ENC_A",
+            "role": "in",
+            "description": "Channel A"
+          },
+          {
+            "pin": "2",
+            "name": "ENC_B",
+            "role": "in",
+            "description": "Channel B"
+          },
+          {
+            "pin": "3",
+            "name": "ENC_Z",
+            "role": "in",
+            "description": "Zero pulse"
+          },
+          {
+            "pin": "4",
+            "name": "+5V",
+            "role": "pwr",
+            "description": "Supply"
+          },
+          {
+            "pin": "5",
+            "name": "GND",
+            "role": "gnd",
+            "description": "Ground"
+          },
+          {
+            "pin": "6",
+            "name": "LIMIT",
+            "role": "in",
+            "description": "End of travel"
+          },
+          {
+            "pin": "7",
+            "name": "HOME",
+            "role": "in",
+            "description": "Reference point"
+          },
+          {
+            "pin": "8",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Sensor supply"
+          },
+          {
+            "pin": "9",
+            "name": "SHIELD",
+            "role": null,
+            "description": "Cable shield"
+          },
+          {
+            "pin": "10",
+            "name": "0V",
+            "role": "gnd",
+            "description": "Sensor ground"
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X2",
+        "type": "CIRC-5",
+        "node": "N3",
+        "label": "Encoder",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "+5V",
+            "role": "pwr",
+            "description": "Supply"
+          },
+          {
+            "pin": "2",
+            "name": "ENC_A",
+            "role": "out",
+            "description": "Channel A"
+          },
+          {
+            "pin": "3",
+            "name": "GND",
+            "role": "gnd",
+            "description": "Ground"
+          },
+          {
+            "pin": "4",
+            "name": "ENC_B",
+            "role": "out",
+            "description": "Channel B"
+          },
+          {
+            "pin": "5",
+            "name": "ENC_Z",
+            "role": "out",
+            "description": "Zero pulse"
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X3",
+        "type": "CIRC-3",
+        "node": "N5",
+        "label": "Limit switch",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Sensor supply"
+          },
+          {
+            "pin": "3",
+            "name": "0V",
+            "role": "gnd",
+            "description": "Sensor ground"
+          },
+          {
+            "pin": "4",
+            "name": "LIMIT",
+            "role": "out",
+            "description": "End of travel"
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X4",
+        "type": "CIRC-3",
+        "node": "N6",
+        "label": "Home switch",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Sensor supply"
+          },
+          {
+            "pin": "3",
+            "name": "0V",
+            "role": "gnd",
+            "description": "Sensor ground"
+          },
+          {
+            "pin": "4",
+            "name": "HOME",
+            "role": "out",
+            "description": "Reference point"
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X5",
+        "type": "PWR-2",
+        "node": "N7",
+        "label": "Supply 24 V",
+        "signals": [
+          {
+            "pin": "1",
+            "name": "+24V",
+            "role": "pwr",
+            "description": "Sensor supply"
+          },
+          {
+            "pin": "2",
+            "name": "0V",
+            "role": "gnd",
+            "description": "Sensor ground"
+          }
+        ],
+        "position": null
+      }
+    ],
+    "splices": [
+      {
+        "id": "SP1",
+        "node": "N2",
+        "label": "+24V",
+        "position": null
+      },
+      {
+        "id": "SP2",
+        "node": "N2",
+        "label": "0V",
+        "position": null
+      }
+    ],
+    "cables": [
+      {
+        "id": "W1",
+        "type": "CABLE-5X0.25-SH"
+      },
+      {
+        "id": "W2",
+        "type": "CABLE-3X0.34"
+      },
+      {
+        "id": "W3",
+        "type": "CABLE-3X0.34"
+      }
+    ],
+    "wires": [
+      {
+        "id": "L1",
+        "color": "RD",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": 2.4,
+        "part_number": ""
+      },
+      {
+        "id": "L2",
+        "color": "BU",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": 2.4,
+        "part_number": ""
+      },
+      {
+        "id": "L3",
+        "color": "RD",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": 2.4,
+        "part_number": ""
+      },
+      {
+        "id": "L4",
+        "color": "BU",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": 2.4,
+        "part_number": ""
+      }
+    ],
+    "connections": [
+      {
+        "id": "C1",
+        "conductor": {
+          "cable": "W1",
+          "core": "1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "1"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C2",
+        "conductor": {
+          "cable": "W1",
+          "core": "2"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "2"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "4"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C3",
+        "conductor": {
+          "cable": "W1",
+          "core": "3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "3"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "5"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C4",
+        "conductor": {
+          "cable": "W1",
+          "core": "4"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "4"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C5",
+        "conductor": {
+          "cable": "W1",
+          "core": "5"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "5"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C6",
+        "conductor": {
+          "shield": "W1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "9"
+        },
+        "end": {
+          "node": "N3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C7",
+        "conductor": {
+          "cable": "W2",
+          "core": "3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "6"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "4"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C8",
+        "conductor": {
+          "cable": "W2",
+          "core": "1"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C9",
+        "conductor": {
+          "cable": "W2",
+          "core": "2"
+        },
+        "start": {
+          "splice": "SP2"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C10",
+        "conductor": {
+          "cable": "W3",
+          "core": "3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "7"
+        },
+        "end": {
+          "connector": "X4",
+          "pin": "4"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C11",
+        "conductor": {
+          "cable": "W3",
+          "core": "1"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X4",
+          "pin": "1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C12",
+        "conductor": {
+          "cable": "W3",
+          "core": "2"
+        },
+        "start": {
+          "splice": "SP2"
+        },
+        "end": {
+          "connector": "X4",
+          "pin": "3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C13",
+        "conductor": {
+          "wire": "L1"
+        },
+        "start": {
+          "connector": "X5",
+          "pin": "1"
+        },
+        "end": {
+          "splice": "SP1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C14",
+        "conductor": {
+          "wire": "L2"
+        },
+        "start": {
+          "connector": "X5",
+          "pin": "2"
+        },
+        "end": {
+          "splice": "SP2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C15",
+        "conductor": {
+          "wire": "L3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "8"
+        },
+        "end": {
+          "splice": "SP1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C16",
+        "conductor": {
+          "wire": "L4"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "10"
+        },
+        "end": {
+          "splice": "SP2"
+        },
+        "extra_length_mm": 0.0
+      }
+    ],
+    "accessories": [
+      {
+        "id": "A1",
+        "kind": "conduit",
+        "part_number": "TUBE-10",
+        "manufacturer": "",
+        "description": "Corrugated tube, 10 mm",
+        "quantity": 900.0,
+        "unit": "mm",
+        "target": {
+          "segment": "S3"
+        },
+        "area_min_mm2": null,
+        "area_max_mm2": null
+      },
+      {
+        "id": "A2",
+        "kind": "label",
+        "part_number": "LABEL-HS",
+        "manufacturer": "",
+        "description": "Heat shrink label",
+        "quantity": 6.0,
+        "unit": "pcs",
+        "target": null,
+        "area_min_mm2": null,
+        "area_max_mm2": null
+      }
+    ],
+    "drawing": {
+      "look": 2,
+      "view": "schematic",
+      "hide_unused_pins": true,
+      "language": "en",
+      "pinout_table": false,
+      "connection_table": true,
+      "style": "sheet",
+      "sheet": null
+    },
+    "disabled_checks": [],
+    "slack": {
+      "extra_mm": 0.0,
+      "percent": 0.0,
+      "extra_length_place": "connector"
+    },
+    "label_template": ""
+  }
+}

@@ -1,0 +1,21 @@
+# Written for AriWire. All parts are made up.
+metadata:
+  title: Two connectors
+connectors:
+  J1:
+    type: Test plug
+    subtype: male
+    pinlabels: [PWR, SIG, GND]
+  J2:
+    type: Test socket
+    pincount: 3
+cables:
+  K1:
+    gauge: 0.25 mm2
+    length: 1.5
+    colors: [RD, YE, BK]
+connections:
+  -
+    - J1: [PWR, SIG, GND]
+    - K1: [1-3]
+    - J2: [3-1]

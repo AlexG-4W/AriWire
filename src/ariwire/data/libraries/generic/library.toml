@@ -1,0 +1,6 @@
+id = "generic"
+name = "Generic parts"
+version = "0.1.0"
+format_version = 1
+source = "Written for AriWire; no manufacturer data"
+license = "MIT"

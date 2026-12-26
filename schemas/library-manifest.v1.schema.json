@@ -1,0 +1,44 @@
+{
+  "additionalProperties": false,
+  "description": "The ``library.toml`` file.",
+  "properties": {
+    "id": {
+      "minLength": 1,
+      "title": "Id",
+      "type": "string"
+    },
+    "name": {
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "version": {
+      "minLength": 1,
+      "title": "Version",
+      "type": "string"
+    },
+    "format_version": {
+      "title": "Format Version",
+      "type": "integer"
+    },
+    "source": {
+      "default": "",
+      "title": "Source",
+      "type": "string"
+    },
+    "license": {
+      "minLength": 1,
+      "title": "License",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "version",
+    "format_version",
+    "license"
+  ],
+  "title": "LibraryManifest",
+  "type": "object"
+}

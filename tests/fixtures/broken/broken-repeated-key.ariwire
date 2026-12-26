@@ -1,0 +1,8 @@
+{
+  "format": "ariwire",
+  "schema_version": 1,
+  "harness": {
+    "name": "First",
+    "name": "Second"
+  }
+}

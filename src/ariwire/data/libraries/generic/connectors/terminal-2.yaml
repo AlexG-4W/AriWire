@@ -1,0 +1,5 @@
+part_number: TERMINAL-2
+description: Terminal block, 2 contacts
+pins:
+  - { number: "1", name: "+", role: pwr }
+  - { number: "2", name: "-", role: gnd }

@@ -1,0 +1,446 @@
+{
+  "format": "ariwire",
+  "schema_version": 2,
+  "harness": {
+    "name": "Example: test bench cable",
+    "number": "EX-001",
+    "revision": "A",
+    "description": "Open, change and print it: it is only an example",
+    "customer": "",
+    "author": "AriWire",
+    "checked_by": "",
+    "date": "2026-12-25",
+    "revisions": [
+      {
+        "revision": "A",
+        "date": "2026-12-25",
+        "description": "First issue",
+        "author": "AriWire"
+      }
+    ],
+    "notes": [
+      "Label both ends of the cable W1.",
+      "Connect the shield on the bench side only."
+    ],
+    "connector_types": [
+      {
+        "part_number": "DSUB-9",
+        "manufacturer": "",
+        "description": "D-Sub, 9 contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "3",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "4",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "5",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "6",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "7",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "8",
+            "name": "",
+            "role": null,
+            "description": ""
+          },
+          {
+            "number": "9",
+            "name": "",
+            "role": null,
+            "description": ""
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": null
+      },
+      {
+        "part_number": "TERMINAL-2",
+        "manufacturer": "",
+        "description": "Terminal block, 2 contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "+",
+            "role": "pwr",
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "-",
+            "role": "gnd",
+            "description": ""
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": null
+      }
+    ],
+    "cable_types": [
+      {
+        "part_number": "CABLE-4X0.5-SHIELDED",
+        "manufacturer": "",
+        "description": "4 x 0.5 mm², shielded",
+        "shielded": true,
+        "outer_diameter_mm": null,
+        "cores": [
+          {
+            "id": "1",
+            "color": "WH",
+            "area_mm2": 0.5
+          },
+          {
+            "id": "2",
+            "color": "BN",
+            "area_mm2": 0.5
+          },
+          {
+            "id": "3",
+            "color": "GN",
+            "area_mm2": 0.5
+          },
+          {
+            "id": "4",
+            "color": "YE",
+            "area_mm2": 0.5
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "N1",
+        "label": ""
+      },
+      {
+        "id": "N2",
+        "label": "branch"
+      },
+      {
+        "id": "N3",
+        "label": ""
+      },
+      {
+        "id": "N4",
+        "label": ""
+      }
+    ],
+    "segments": [
+      {
+        "id": "S1",
+        "start": "N1",
+        "end": "N2",
+        "length_mm": 300.0
+      },
+      {
+        "id": "S2",
+        "start": "N2",
+        "end": "N3",
+        "length_mm": 250.0
+      },
+      {
+        "id": "S3",
+        "start": "N2",
+        "end": "N4",
+        "length_mm": 120.0
+      }
+    ],
+    "connectors": [
+      {
+        "id": "X1",
+        "type": "DSUB-9",
+        "node": "N1",
+        "label": "Test bench",
+        "signals": [
+          {
+            "pin": "2",
+            "name": "RXD",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "3",
+            "name": "TXD",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "5",
+            "name": "GND",
+            "role": "gnd",
+            "description": ""
+          },
+          {
+            "pin": "7",
+            "name": "RTS",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "8",
+            "name": "CTS",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "9",
+            "name": "+5V",
+            "role": "pwr",
+            "description": ""
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X2",
+        "type": "DSUB-9",
+        "node": "N3",
+        "label": "Board",
+        "signals": [
+          {
+            "pin": "2",
+            "name": "RXD",
+            "role": "in",
+            "description": ""
+          },
+          {
+            "pin": "3",
+            "name": "TXD",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "5",
+            "name": "GND",
+            "role": "gnd",
+            "description": ""
+          },
+          {
+            "pin": "7",
+            "name": "RTS",
+            "role": "out",
+            "description": ""
+          },
+          {
+            "pin": "8",
+            "name": "CTS",
+            "role": "in",
+            "description": ""
+          }
+        ],
+        "position": null
+      },
+      {
+        "id": "X3",
+        "type": "TERMINAL-2",
+        "node": "N4",
+        "label": "Power",
+        "signals": [],
+        "position": null
+      }
+    ],
+    "splices": [
+      {
+        "id": "SP1",
+        "node": "N2",
+        "label": "GND",
+        "position": null
+      }
+    ],
+    "cables": [
+      {
+        "id": "W1",
+        "type": "CABLE-4X0.5-SHIELDED"
+      }
+    ],
+    "wires": [
+      {
+        "id": "L1",
+        "color": "GNYE",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": null,
+        "part_number": ""
+      },
+      {
+        "id": "L2",
+        "color": "GNYE",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": null,
+        "part_number": ""
+      },
+      {
+        "id": "L3",
+        "color": "RD",
+        "area_mm2": 0.75,
+        "outer_diameter_mm": null,
+        "part_number": ""
+      },
+      {
+        "id": "L4",
+        "color": "BU",
+        "area_mm2": 0.25,
+        "outer_diameter_mm": null,
+        "part_number": ""
+      }
+    ],
+    "connections": [
+      {
+        "id": "C1",
+        "conductor": {
+          "cable": "W1",
+          "core": "1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "2"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "3"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C2",
+        "conductor": {
+          "cable": "W1",
+          "core": "2"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "3"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C3",
+        "conductor": {
+          "cable": "W1",
+          "core": "3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "5"
+        },
+        "end": {
+          "splice": "SP1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C4",
+        "conductor": {
+          "wire": "L1"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "5"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C5",
+        "conductor": {
+          "wire": "L2"
+        },
+        "start": {
+          "splice": "SP1"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "2"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C6",
+        "conductor": {
+          "wire": "L3"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "9"
+        },
+        "end": {
+          "connector": "X3",
+          "pin": "1"
+        },
+        "extra_length_mm": 30.0
+      },
+      {
+        "id": "C7",
+        "conductor": {
+          "wire": "L4"
+        },
+        "start": {
+          "connector": "X2",
+          "pin": "7"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "8"
+        },
+        "extra_length_mm": 40.0
+      }
+    ],
+    "accessories": [],
+    "drawing": {
+      "look": 2,
+      "view": "schematic",
+      "hide_unused_pins": true,
+      "language": "en",
+      "pinout_table": false,
+      "connection_table": false,
+      "style": "sheet",
+      "sheet": null
+    },
+    "disabled_checks": [],
+    "slack": {
+      "extra_mm": 0.0,
+      "percent": 0.0,
+      "extra_length_place": "connector"
+    },
+    "label_template": ""
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "format": "ariwire",
+  "schema_version": 2,
+  "harness": {
+    "name": "Minimal",
+    "number": "",
+    "revision": "",
+    "description": "",
+    "customer": "",
+    "author": "",
+    "checked_by": "",
+    "date": null,
+    "revisions": [],
+    "notes": [],
+    "connector_types": [
+      {
+        "part_number": "TWO-PIN",
+        "manufacturer": "",
+        "description": "Two contacts",
+        "pins": [
+          {
+            "number": "1",
+            "name": "+",
+            "role": "pwr",
+            "description": ""
+          },
+          {
+            "number": "2",
+            "name": "-",
+            "role": "gnd",
+            "description": ""
+          }
+        ],
+        "image": null,
+        "points": [],
+        "picture": null
+      }
+    ],
+    "cable_types": [
+      {
+        "part_number": "TWO-CORE",
+        "manufacturer": "",
+        "description": "",
+        "shielded": false,
+        "outer_diameter_mm": null,
+        "cores": [
+          {
+            "id": "1",
+            "color": "RD",
+            "area_mm2": 0.5
+          },
+          {
+            "id": "2",
+            "color": "BK",
+            "area_mm2": 0.5
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "N1",
+        "label": ""
+      },
+      {
+        "id": "N2",
+        "label": ""
+      }
+    ],
+    "segments": [
+      {
+        "id": "S1",
+        "start": "N1",
+        "end": "N2",
+        "length_mm": 500.0
+      }
+    ],
+    "connectors": [
+      {
+        "id": "X1",
+        "type": "TWO-PIN",
+        "node": "N1",
+        "label": "",
+        "signals": [],
+        "position": null
+      },
+      {
+        "id": "X2",
+        "type": "TWO-PIN",
+        "node": "N2",
+        "label": "",
+        "signals": [],
+        "position": null
+      }
+    ],
+    "splices": [],
+    "cables": [
+      {
+        "id": "W1",
+        "type": "TWO-CORE"
+      }
+    ],
+    "wires": [],
+    "connections": [
+      {
+        "id": "C1",
+        "conductor": {
+          "cable": "W1",
+          "core": "1"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "1"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "1"
+        },
+        "extra_length_mm": 0.0
+      },
+      {
+        "id": "C2",
+        "conductor": {
+          "cable": "W1",
+          "core": "2"
+        },
+        "start": {
+          "connector": "X1",
+          "pin": "2"
+        },
+        "end": {
+          "connector": "X2",
+          "pin": "2"
+        },
+        "extra_length_mm": 0.0
+      }
+    ],
+    "accessories": [],
+    "drawing": {
+      "look": 1,
+      "view": "schematic",
+      "hide_unused_pins": false,
+      "language": "en",
+      "pinout_table": false,
+      "connection_table": false,
+      "style": "",
+      "sheet": null
+    },
+    "disabled_checks": [],
+    "slack": {
+      "extra_mm": 0.0,
+      "percent": 0.0,
+      "extra_length_place": "connector"
+    },
+    "label_template": ""
+  }
+}

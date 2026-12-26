@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211.45mm" height="163mm" viewBox="0 0 211.45 163" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title>AW-0001 · Тестовый жгут RS-232 · rev. A</title>
+  <rect width="211.45" height="163" fill="#ffffff" />
+  <text x="10" y="15" font-size="5" fill="#000000" font-weight="bold">AW-0001 · Тестовый жгут RS-232 · rev. A</text>
+  <polyline points="32.85,46 74.95,46 122.95,52 126.95,52" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="32.85,46 74.95,46 122.95,52 126.95,52" fill="none" stroke="#ffffff" stroke-width="0.7" />
+  <text x="34.85" y="45" font-size="2.5" fill="#000000">W1:1 WH 0.5 mm² 550 mm</text>
+  <polyline points="32.85,52 74.95,52 122.95,46 126.95,46" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="32.85,52 74.95,52 122.95,46 126.95,46" fill="none" stroke="#7b4a1e" stroke-width="0.7" />
+  <text x="34.85" y="51" font-size="2.5" fill="#000000">W1:2 BN 0.5 mm² 550 mm</text>
+  <polyline points="32.85,64 74.95,64 122.95,144 126.95,144" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="32.85,64 74.95,64 122.95,144 126.95,144" fill="none" stroke="#2e7d32" stroke-width="0.7" />
+  <text x="34.85" y="63" font-size="2.5" fill="#000000">W1:3 GN 0.5 mm² 300 mm</text>
+  <polyline points="32.85,88 74.95,88 122.95,116 126.95,116" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="32.85,88 74.95,88 122.95,116 126.95,116" fill="none" stroke="#d32f2f" stroke-width="0.7" />
+  <text x="34.85" y="87" font-size="2.5" fill="#000000">L3 RD 0.75 mm² 450 mm</text>
+  <polyline points="141.8,144 193.45,144 193.45,64 149.8,64" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="141.8,144 193.45,144 193.45,64 149.8,64" fill="none" stroke="#2e7d32" stroke-width="0.7" />
+  <polyline points="141.8,144 193.45,144 193.45,64 149.8,64" fill="none" stroke="#fdd835" stroke-width="0.7" stroke-dasharray="2 2" />
+  <text x="151.8" y="143" font-size="2.5" fill="#000000">L1 GNYE 0.75 mm² 250 mm</text>
+  <polyline points="141.8,150 197.45,150 197.45,122 146.7,122" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="141.8,150 197.45,150 197.45,122 146.7,122" fill="none" stroke="#2e7d32" stroke-width="0.7" />
+  <polyline points="141.8,150 197.45,150 197.45,122 146.7,122" fill="none" stroke="#fdd835" stroke-width="0.7" stroke-dasharray="2 2" />
+  <text x="151.8" y="149" font-size="2.5" fill="#000000">L2 GNYE 0.75 mm² 120 mm</text>
+  <polyline points="149.8,76 201.45,76 201.45,82 149.8,82" fill="none" stroke="#000000" stroke-width="1" />
+  <polyline points="149.8,76 201.45,76 201.45,82 149.8,82" fill="none" stroke="#1565c0" stroke-width="0.7" />
+  <text x="151.8" y="75" font-size="2.5" fill="#000000">L4 BU 0.25 mm² 40 mm</text>
+  <rect x="10" y="25" width="22.85" height="12" fill="#e8edf2" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="28.88" font-size="2.5" fill="#000000" font-weight="bold">X1 Стенд</text>
+  <text x="12" y="34.88" font-size="2.5" fill="#000000">DSUB-9</text>
+  <rect x="10" y="37" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="40.88" font-size="2.5" fill="#000000">1</text>
+  <rect x="15.55" y="37" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="24.2" y="37" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="10" y="43" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="46.88" font-size="2.5" fill="#000000">2</text>
+  <rect x="15.55" y="43" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.55" y="46.88" font-size="2.5" fill="#000000">RXD</text>
+  <rect x="24.2" y="43" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="26.2" y="46.88" font-size="2.5" fill="#000000">in</text>
+  <rect x="10" y="49" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="52.88" font-size="2.5" fill="#000000">3</text>
+  <rect x="15.55" y="49" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.55" y="52.88" font-size="2.5" fill="#000000">TXD</text>
+  <rect x="24.2" y="49" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="26.2" y="52.88" font-size="2.5" fill="#000000">out</text>
+  <rect x="10" y="55" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="58.88" font-size="2.5" fill="#000000">4</text>
+  <rect x="15.55" y="55" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="24.2" y="55" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="10" y="61" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="64.88" font-size="2.5" fill="#000000">5</text>
+  <rect x="15.55" y="61" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.55" y="64.88" font-size="2.5" fill="#000000">GND</text>
+  <rect x="24.2" y="61" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="26.2" y="64.88" font-size="2.5" fill="#000000">gnd</text>
+  <rect x="10" y="67" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="70.88" font-size="2.5" fill="#000000">6</text>
+  <rect x="15.55" y="67" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="24.2" y="67" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="10" y="73" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="76.88" font-size="2.5" fill="#000000">7</text>
+  <rect x="15.55" y="73" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.55" y="76.88" font-size="2.5" fill="#000000">RTS</text>
+  <rect x="24.2" y="73" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="26.2" y="76.88" font-size="2.5" fill="#000000">out</text>
+  <rect x="10" y="79" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="82.88" font-size="2.5" fill="#000000">8</text>
+  <rect x="15.55" y="79" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.55" y="82.88" font-size="2.5" fill="#000000">CTS</text>
+  <rect x="24.2" y="79" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="26.2" y="82.88" font-size="2.5" fill="#000000">in</text>
+  <rect x="10" y="85" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="12" y="88.88" font-size="2.5" fill="#000000">9</text>
+  <rect x="15.55" y="85" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="17.55" y="88.88" font-size="2.5" fill="#000000">+5V</text>
+  <rect x="24.2" y="85" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="26.2" y="88.88" font-size="2.5" fill="#000000">pwr</text>
+  <rect x="126.95" y="25" width="22.85" height="12" fill="#e8edf2" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="28.88" font-size="2.5" fill="#000000" font-weight="bold">X2 Плата</text>
+  <text x="128.95" y="34.88" font-size="2.5" fill="#000000">DSUB-9</text>
+  <rect x="126.95" y="37" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="40.88" font-size="2.5" fill="#000000">1</text>
+  <rect x="132.5" y="37" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="141.15" y="37" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="126.95" y="43" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="46.88" font-size="2.5" fill="#000000">2</text>
+  <rect x="132.5" y="43" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="46.88" font-size="2.5" fill="#000000">RXD</text>
+  <rect x="141.15" y="43" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="143.15" y="46.88" font-size="2.5" fill="#000000">in</text>
+  <rect x="126.95" y="49" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="52.88" font-size="2.5" fill="#000000">3</text>
+  <rect x="132.5" y="49" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="52.88" font-size="2.5" fill="#000000">TXD</text>
+  <rect x="141.15" y="49" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="143.15" y="52.88" font-size="2.5" fill="#000000">out</text>
+  <rect x="126.95" y="55" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="58.88" font-size="2.5" fill="#000000">4</text>
+  <rect x="132.5" y="55" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="141.15" y="55" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="126.95" y="61" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="64.88" font-size="2.5" fill="#000000">5</text>
+  <rect x="132.5" y="61" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="64.88" font-size="2.5" fill="#000000">GND</text>
+  <rect x="141.15" y="61" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="143.15" y="64.88" font-size="2.5" fill="#000000">gnd</text>
+  <rect x="126.95" y="67" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="70.88" font-size="2.5" fill="#000000">6</text>
+  <rect x="132.5" y="67" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="141.15" y="67" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="126.95" y="73" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="76.88" font-size="2.5" fill="#000000">7</text>
+  <rect x="132.5" y="73" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="76.88" font-size="2.5" fill="#000000">RTS</text>
+  <rect x="141.15" y="73" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="143.15" y="76.88" font-size="2.5" fill="#000000">out</text>
+  <rect x="126.95" y="79" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="82.88" font-size="2.5" fill="#000000">8</text>
+  <rect x="132.5" y="79" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="82.88" font-size="2.5" fill="#000000">CTS</text>
+  <rect x="141.15" y="79" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="143.15" y="82.88" font-size="2.5" fill="#000000">in</text>
+  <rect x="126.95" y="85" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="88.88" font-size="2.5" fill="#000000">9</text>
+  <rect x="132.5" y="85" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="141.15" y="85" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <rect x="126.95" y="101" width="19.75" height="12" fill="#e8edf2" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="104.88" font-size="2.5" fill="#000000" font-weight="bold">X3 Питание</text>
+  <text x="128.95" y="110.88" font-size="2.5" fill="#000000">TERMINAL-2</text>
+  <rect x="126.95" y="113" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="116.88" font-size="2.5" fill="#000000">1</text>
+  <rect x="132.5" y="113" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="116.88" font-size="2.5" fill="#000000">+</text>
+  <rect x="138.05" y="113" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="140.05" y="116.88" font-size="2.5" fill="#000000">pwr</text>
+  <rect x="126.95" y="119" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="122.88" font-size="2.5" fill="#000000">2</text>
+  <rect x="132.5" y="119" width="5.55" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="134.5" y="122.88" font-size="2.5" fill="#000000">-</text>
+  <rect x="138.05" y="119" width="8.65" height="6" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+  <text x="140.05" y="122.88" font-size="2.5" fill="#000000">gnd</text>
+  <rect x="126.95" y="135" width="14.85" height="6" fill="#e8edf2" stroke="#000000" stroke-width="0.25" />
+  <text x="128.95" y="138.88" font-size="2.5" fill="#000000" font-weight="bold">SP1 GND</text>
+  <rect x="126.95" y="141" width="14.85" height="12" fill="#ffffff" stroke="#000000" stroke-width="0.25" />
+</svg>

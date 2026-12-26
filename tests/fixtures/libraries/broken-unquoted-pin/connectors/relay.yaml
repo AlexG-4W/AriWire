@@ -1,0 +1,3 @@
+part_number: RELAY
+pins:
+  - { number: 010, name: NO }

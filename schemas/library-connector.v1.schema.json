@@ -1,0 +1,131 @@
+{
+  "$defs": {
+    "PicturePoint": {
+      "additionalProperties": false,
+      "description": "A connection point defined by the author of the picture; a hint for pin positions.",
+      "properties": {
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "PicturePoint",
+      "type": "object"
+    },
+    "Pin": {
+      "additionalProperties": false,
+      "description": "One pin position of a connector type.",
+      "properties": {
+        "number": {
+          "minLength": 1,
+          "title": "Number",
+          "type": "string"
+        },
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PinRole"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "number"
+      ],
+      "title": "Pin",
+      "type": "object"
+    },
+    "PinRole": {
+      "description": "Function of a pin, seen from the device that the connector belongs to.",
+      "enum": [
+        "in",
+        "out",
+        "io",
+        "pwr",
+        "gnd"
+      ],
+      "title": "PinRole",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "A connector as stored in a library file; its picture is a separate image file.",
+  "properties": {
+    "part_number": {
+      "minLength": 1,
+      "title": "Part Number",
+      "type": "string"
+    },
+    "manufacturer": {
+      "default": "",
+      "title": "Manufacturer",
+      "type": "string"
+    },
+    "description": {
+      "default": "",
+      "title": "Description",
+      "type": "string"
+    },
+    "pins": {
+      "items": {
+        "$ref": "#/$defs/Pin"
+      },
+      "minItems": 1,
+      "title": "Pins",
+      "type": "array"
+    },
+    "image": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Image"
+    },
+    "points": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/PicturePoint"
+      },
+      "title": "Points",
+      "type": "array"
+    }
+  },
+  "required": [
+    "part_number",
+    "pins"
+  ],
+  "title": "LibraryConnector",
+  "type": "object"
+}

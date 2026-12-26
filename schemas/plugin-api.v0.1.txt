@@ -1,0 +1,569 @@
+# ariwire.plugins.api
+
+PLUGIN_API_VERSION = (0, 1)
+
+class Extension(Protocol):
+
+    @property
+    def id(self) -> str:
+        ...
+
+    @property
+    def title(self) -> str:
+        ...
+
+class FileExtension(Extension, Protocol):
+
+    @property
+    def suffixes(self) -> tuple[str, ...]:
+        ...
+
+class Importer(FileExtension, Protocol):
+
+    def load(self, path: Path) -> tuple[Harness, Iterable[Issue]]:
+        ...
+
+class Exporter(FileExtension, Protocol):
+
+    def export(self, harness: Harness, path: Path) -> None:
+        ...
+
+class DrawingExporter(FileExtension, Protocol):
+
+    def export(self, drawing: Drawing, path: Path) -> None:
+        ...
+
+class Validator(Extension, Protocol):
+
+    def validate(self, harness: Harness) -> Iterable[Issue]:
+        ...
+
+class DrawingStyle(Extension, Protocol):
+
+    def apply(self, drawing: Drawing, harness: Harness, company: Company) -> Drawing:
+        ...
+
+class LibrarySource(FileExtension, Protocol):
+
+    def read(self, path: Path) -> tuple[ForeignLibrary, Iterable[Issue]]:
+        ...
+
+class Inspector(FileExtension, Protocol):
+
+    def inspect(self, path: Path, *, names: bool) -> Iterable[str]:
+        ...
+
+class Registry(Protocol):
+
+    def add_importer(self, importer: Importer) -> None:
+        ...
+
+    def add_exporter(self, exporter: Exporter) -> None:
+        ...
+
+    def add_drawing_exporter(self, exporter: DrawingExporter) -> None:
+        ...
+
+    def add_validator(self, validator: Validator) -> None:
+        ...
+
+    def add_style(self, style: DrawingStyle) -> None:
+        ...
+
+    def add_library_source(self, source: LibrarySource) -> None:
+        ...
+
+    def add_inspector(self, inspector: Inspector) -> None:
+        ...
+
+class Plugin(Protocol):
+
+    @property
+    def name(self) -> str:
+        ...
+
+    @property
+    def requires_api(self) -> str:
+        ...
+
+    def register(self, registry: Registry) -> None:
+        ...
+
+
+# ariwire.plugins.loader
+
+ENTRY_POINT_GROUP = 'ariwire.plugins'
+
+
+# ariwire.core.base
+
+Identifier = Annotated[str, Field(min_length=1)]
+
+class DataError(ValueError):
+    ...
+
+class StrictModel(BaseModel):
+    model_config = ConfigDict(extra='forbid', strict=True, frozen=True, allow_inf_nan=False)
+
+    @classmethod
+    def from_plain(cls, data: Any, source: str) -> Self:
+        ...
+
+
+# ariwire.core.company
+
+@dataclass(frozen=True, slots=True)
+class Company:
+    name: str = ''
+    logo: Picture | None = None
+
+
+# ariwire.core.drawing
+
+Point = tuple[float, float]
+
+Box = tuple[float, float, float, float]
+
+Owner = tuple[str, ...]
+
+class Layer(StrEnum):
+    WIRE = 'wire'
+    TABLE = 'table'
+    TEXT = 'text'
+    FRAME = 'frame'
+    DIMENSION = 'dimension'
+    SYMBOL = 'symbol'
+
+@dataclass(frozen=True, slots=True)
+class Stroke:
+    color: str = '#000000'
+    width: float = 0.25
+    dash: tuple[float, ...] = ()
+
+@dataclass(frozen=True, slots=True)
+class Polyline:
+    points: tuple[Point, ...]
+    stroke: Stroke = Stroke()
+    layer: Layer = Layer.WIRE
+    owner: Owner = ()
+    fill: str | None = None
+
+@dataclass(frozen=True, slots=True)
+class Rect:
+    x: float
+    y: float
+    width: float
+    height: float
+    stroke: Stroke = Stroke()
+    fill: str | None = None
+    layer: Layer = Layer.TABLE
+    owner: Owner = ()
+
+@dataclass(frozen=True, slots=True)
+class Text:
+    x: float
+    y: float
+    text: str
+    size: float = 2.5
+    bold: bool = False
+    color: str = '#000000'
+    angle: float = 0.0
+    layer: Layer = Layer.TEXT
+    owner: Owner = ()
+
+@dataclass(frozen=True, slots=True)
+class Circle:
+    x: float
+    y: float
+    radius: float
+    stroke: Stroke = Stroke()
+    fill: str | None = None
+    layer: Layer = Layer.SYMBOL
+    owner: Owner = ()
+
+@dataclass(frozen=True, slots=True)
+class Arc:
+    x: float
+    y: float
+    radius: float
+    start: float
+    end: float
+    stroke: Stroke = Stroke()
+    layer: Layer = Layer.SYMBOL
+    owner: Owner = ()
+
+    def point(self, angle: float) -> Point:
+        ...
+
+@dataclass(frozen=True, slots=True)
+class Image:
+    x: float
+    y: float
+    width: float
+    height: float
+    data: bytes = field(repr=False)
+    angle: float = 0.0
+    layer: Layer = Layer.SYMBOL
+    owner: Owner = ()
+
+    @property
+    def kind(self) -> str:
+        ...
+
+    def corners(self) -> tuple[Point, Point, Point, Point]:
+        ...
+
+Shape = Polyline | Rect | Text | Circle | Arc | Image
+
+def crossed_frame(image: Image) -> tuple[Polyline, Polyline, Polyline]:
+    ...
+
+def turned(point: Point, around: Point, angle: float) -> Point:
+    ...
+
+def turned_box(box: Box, around: Point, angle: float) -> Box:
+    ...
+
+def moved(shape: Shape, scale: float, dx: float, dy: float) -> Shape:
+    ...
+
+@dataclass(frozen=True, slots=True)
+class Drawing:
+    title: str
+    width: float
+    height: float
+    shapes: tuple[Shape, ...]
+
+
+# ariwire.core.fonts
+
+SMALLEST_TEXT = 1.8
+
+def one_line(text: str) -> str:
+    ...
+
+def text_width(text: str, size: float) -> float:
+    ...
+
+def fit(text: str, size: float, width: float) -> str:
+    ...
+
+def wrap(text: str, size: float, width: float, most: int, *, inside_words: bool=False) -> list[str]:
+    ...
+
+
+# ariwire.core.model
+
+class Node(StrictModel):
+    id: Identifier
+    label: str = ''
+
+class Segment(StrictModel):
+    id: Identifier
+    start: Identifier
+    end: Identifier
+    length_mm: PositiveNumber | None = None
+
+class Position(StrictModel):
+    column: Annotated[int, Field(ge=0, le=10000)]
+    y: Annotated[float, Field(ge=0, le=100000)]
+
+class PinSignal(StrictModel):
+    pin: Identifier
+    name: str
+    role: PinRole | None = None
+    description: str = ''
+
+class Connector(StrictModel):
+    id: Identifier
+    type: Identifier
+    node: Identifier
+    label: str = ''
+    signals: tuple[PinSignal, ...] = ()
+    position: Position | None = None
+
+class Splice(StrictModel):
+    id: Identifier
+    node: Identifier
+    label: str = ''
+    position: Position | None = None
+
+class Cable(StrictModel):
+    id: Identifier
+    type: Identifier
+
+class Wire(StrictModel):
+    id: Identifier
+    color: str = ''
+    area_mm2: PositiveNumber | None = None
+    outer_diameter_mm: PositiveNumber | None = None
+    part_number: str = ''
+
+class PinRef(StrictModel):
+    connector: Identifier
+    pin: Identifier
+
+class SpliceRef(StrictModel):
+    splice: Identifier
+
+class FreeEnd(StrictModel):
+    node: Identifier
+
+class CoreRef(StrictModel):
+    cable: Identifier
+    core: Identifier
+
+class WireRef(StrictModel):
+    wire: Identifier
+
+class ShieldRef(StrictModel):
+    shield: Identifier
+
+EndPoint = PinRef | SpliceRef | FreeEnd
+
+ConductorRef = CoreRef | WireRef | ShieldRef
+
+class Connection(StrictModel):
+    id: Identifier
+    conductor: ConductorRef
+    start: EndPoint
+    end: EndPoint
+    extra_length_mm: NotNegativeNumber = 0.0
+
+class ConnectorRef(StrictModel):
+    connector: Identifier
+
+class SegmentRef(StrictModel):
+    segment: Identifier
+
+class CableRef(StrictModel):
+    cable: Identifier
+
+PartPlace = PinRef | ConnectorRef | SegmentRef | SpliceRef | CableRef
+
+class Accessory(StrictModel):
+    id: Identifier
+    kind: AccessoryKind
+    part_number: Identifier
+    manufacturer: str = ''
+    description: str = ''
+    quantity: PositiveNumber = 1.0
+    unit: Unit = Unit.PIECES
+    target: PartPlace | None = None
+    area_min_mm2: PositiveNumber | None = None
+    area_max_mm2: PositiveNumber | None = None
+
+class Revision(StrictModel):
+    revision: Identifier
+    date: datetime.date | None = None
+    description: str = ''
+    author: str = ''
+
+class ExtraPlace(StrEnum):
+    CONNECTOR = 'connector'
+    SPLICE = 'splice'
+    BOTH = 'both'
+
+class Slack(StrictModel):
+    extra_mm: Annotated[float, Field(ge=0, le=100000)] = 0.0
+    percent: Annotated[float, Field(ge=0, le=100)] = 0.0
+    extra_length_place: ExtraPlace = ExtraPlace.CONNECTOR
+
+class DisabledCheck(StrictModel):
+    code: Identifier
+    reason: Identifier
+
+class DrawingOptions(StrictModel):
+    look: Literal[1, 2] = 2
+    view: Literal['schematic', 'topology'] = 'schematic'
+    hide_unused_pins: bool = False
+    language: Literal['en', 'ru'] = 'en'
+    pinout_table: bool = False
+    connection_table: bool = False
+    style: str = ''
+    sheet: Literal['A4', 'A3', 'A2', 'A1', 'A0'] | None = None
+
+class Harness(StrictModel):
+    name: Identifier
+    number: str = ''
+    revision: str = ''
+    description: str = ''
+    customer: str = ''
+    author: str = ''
+    checked_by: str = ''
+    date: datetime.date | None = None
+    revisions: tuple[Revision, ...] = ()
+    notes: tuple[str, ...] = ()
+    connector_types: tuple[ConnectorType, ...] = ()
+    cable_types: tuple[CableType, ...] = ()
+    nodes: tuple[Node, ...] = ()
+    segments: tuple[Segment, ...] = ()
+    connectors: tuple[Connector, ...] = ()
+    splices: tuple[Splice, ...] = ()
+    cables: tuple[Cable, ...] = ()
+    wires: tuple[Wire, ...] = ()
+    connections: tuple[Connection, ...] = ()
+    accessories: tuple[Accessory, ...] = ()
+    drawing: DrawingOptions = DrawingOptions()
+    disabled_checks: tuple[DisabledCheck, ...] = ()
+    slack: Slack = Slack()
+    label_template: str = ''
+
+
+# ariwire.core.parts
+
+PositiveNumber = Annotated[float, Field(gt=0), AfterValidator(countable)]
+
+NotNegativeNumber = Annotated[float, Field(ge=0), AfterValidator(countable)]
+
+class PinRole(StrEnum):
+    IN = 'in'
+    OUT = 'out'
+    IO = 'io'
+    PWR = 'pwr'
+    GND = 'gnd'
+
+class Pin(StrictModel):
+    number: Identifier
+    name: str = ''
+    role: PinRole | None = None
+    description: str = ''
+
+class LibraryConnector(StrictModel):
+    part_number: Identifier
+    manufacturer: str = ''
+    description: str = ''
+    pins: Annotated[tuple[Pin, ...], Field(min_length=1)]
+    image: str | None = None
+    points: tuple[PicturePoint, ...] = ()
+
+class ConnectorType(LibraryConnector):
+    picture: Picture | None = None
+
+class Core(StrictModel):
+    id: Identifier
+    color: str = ''
+    area_mm2: PositiveNumber | None = None
+
+class CableType(StrictModel):
+    part_number: Identifier
+    manufacturer: str = ''
+    description: str = ''
+    shielded: bool = False
+    outer_diameter_mm: PositiveNumber | None = None
+    cores: Annotated[tuple[Core, ...], Field(min_length=1)]
+
+class AccessoryKind(StrEnum):
+    TERMINAL = 'terminal'
+    SEAL = 'seal'
+    BACKSHELL = 'backshell'
+    CONDUIT = 'conduit'
+    LABEL = 'label'
+    TIE = 'tie'
+    OTHER = 'other'
+
+class Unit(StrEnum):
+    PIECES = 'pcs'
+    MILLIMETRES = 'mm'
+
+@dataclass(frozen=True, slots=True)
+class ForeignLibrary:
+    id: str
+    name: str
+    connectors: tuple[ConnectorType, ...] = ()
+    cables: tuple[CableType, ...] = ()
+    version: str = '1'
+    source: str = ''
+    license: str = 'not specified'
+
+
+# ariwire.core.picture
+
+Positive = Annotated[float, Field(gt=0)]
+
+NotNegative = Annotated[float, Field(ge=0)]
+
+Color = Annotated[str, Field(pattern='^#[0-9a-f]{6}$')]
+
+class PictureLine(StrictModel):
+    kind: Literal['line'] = 'line'
+    points: Annotated[tuple[Point, ...], Field(min_length=2)]
+    width: NotNegative = 0.25
+    color: Color = '#000000'
+    fill: Color | None = None
+
+class PictureCircle(StrictModel):
+    kind: Literal['circle'] = 'circle'
+    x: float
+    y: float
+    radius: Positive
+    width: NotNegative = 0.25
+    color: Color = '#000000'
+    fill: Color | None = None
+
+class PictureArc(StrictModel):
+    kind: Literal['arc'] = 'arc'
+    x: float
+    y: float
+    radius: Positive
+    start: float
+    end: float
+    width: NotNegative = 0.25
+    color: Color = '#000000'
+
+def arc_angles(start: float, turn: float) -> tuple[float, float]:
+    ...
+
+class PictureText(StrictModel):
+    kind: Literal['text'] = 'text'
+    x: float
+    y: float
+    text: str
+    size: Positive = 2.5
+    color: Color = '#000000'
+    angle: float = 0.0
+
+class PictureImage(StrictModel):
+    kind: Literal['image'] = 'image'
+    x: float
+    y: float
+    width: Positive
+    height: Positive
+    data: Annotated[str, Field(json_schema_extra={'contentEncoding': 'base64'}, repr=False)]
+    angle: float = 0.0
+
+    @classmethod
+    def of(cls, data: bytes, x: float, y: float, width: float, height: float) -> Self:
+        ...
+
+    def content(self) -> bytes:
+        ...
+
+class PicturePoint(StrictModel):
+    name: str = ''
+    x: float
+    y: float
+
+PictureShape = Annotated[PictureLine | PictureCircle | PictureArc | PictureText | PictureImage, Field(discriminator='kind')]
+
+class Picture(StrictModel):
+    width: Positive
+    height: Positive
+    shapes: tuple[PictureShape, ...]
+
+def drawn(picture: Picture, x: float, y: float, scale: float, owner: Owner=()) -> Iterator[Shape]:
+    ...
+
+
+# ariwire.core.validation
+
+class Severity(StrEnum):
+    ERROR = 'error'
+    WARNING = 'warning'
+
+@dataclass(frozen=True, slots=True)
+class Issue:
+    severity: Severity
+    code: str
+    where: str
+    message: str

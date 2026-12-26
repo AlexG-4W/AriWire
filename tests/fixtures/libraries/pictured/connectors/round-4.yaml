@@ -1,0 +1,8 @@
+part_number: TEST-ROUND-4
+description: Test round connector, 4 contacts, seen from the mating side
+image: images/round-4.svg
+pins:
+  - { number: "1", name: PWR, role: pwr }
+  - { number: "2", name: SIG, role: out }
+  - { number: "3", name: GND, role: gnd }
+  - { number: "4" }

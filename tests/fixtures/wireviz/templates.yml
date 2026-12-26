@@ -1,0 +1,32 @@
+# Templates, elements without names, a loop and free ends.
+metadata: {title: Templates}
+options:
+  template_separator: "."
+connectors:
+  PLUG: &plug
+    type: Test plug
+    pincount: 2
+  LUG:
+    style: simple
+    type: Test lug
+  DB:
+    <<: *plug
+    pincount: 4
+    loops:
+      - [3, 4]
+cables:
+  WIRE:
+    wirecount: 2
+    length: 1 ft
+connections:
+  -
+    - DB: [1, 2]
+    - WIRE.W1: [1, 2]
+    - PLUG.P1: [1, 2]
+  -
+    - DB: [1, 2]
+    - WIRE.: [1, 2]
+    - LUG.
+  -
+    - PLUG.P1: 1
+    - WIRE.W3: 2
